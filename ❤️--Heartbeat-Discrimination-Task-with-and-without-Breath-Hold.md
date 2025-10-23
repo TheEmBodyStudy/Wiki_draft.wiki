@@ -2,7 +2,7 @@ A forced choice task measuring cardiac interoception where participants discrimi
 
 💻[Equipment and Installation](https://github.com/Hannah-Savage/Wiki_draft/wiki/%E2%9D%A4%EF%B8%8F-Heartbeat-Discrimination-Task-with-and-without-Breath-Hold:-Equipment-and-Installation)
 
-▶️[Running the task](Link)
+▶️[Running the task](https://github.com/Hannah-Savage/Wiki_draft/wiki/%E2%9D%A4%EF%B8%8F-Heartbeat-Discrimination-Task-with-and-without-Breath-Hold:-Running-the-task)
 
 ℹ️ [Additional Information](Link)
 
