@@ -1,3 +1,7 @@
+# Preparing to run the task
+This task requires a specific set up in Spike - the code that plays the tones relative to the detected R-peak. After you have loaded the appropriate configuration file, *_do not open a new data file_*. Rather, load and run the Spike code `Cardiac_tones_0104`. Use the `Start Sample` to begin recording. Adjust the threshold for peak detection such that the R-peak is discriminated, and there is a single trigger per peak. It should look something like this: [ADD PICTURE].
+
+***
 # Running the task: 
 1. Launch `embody_start.py` in PsychoPy
 2. Enter participant details
@@ -17,4 +21,39 @@ Read the instructions on the screen. Make sure you have control of the keyboard,
 
 > The whole task takes about 30 minutes and you will be offered short breaks throughout. We will now do a couple of practice trials, so you can hear some beeps, try the breath hold, and practice how to respond.
 
+> *_Press ENTER to start the training._*
 
+> It is very important that you stay as still as possible during the task, especially when the beeps are playing. If there is too much movement, the task won’t work and we may have to restart. We will have a couple of breaks throughout where you can shuffle and get comfortable if necessary, but, again, please stay as still as possible for the rest of the time. Remember, if you don’t know the answer, just give it your best guess. Do you have any questions before we begin? 
+
+> *_Press ENTER to start the task._* 
+
+> *_After the eight beeps have played, ask the participant for their response_* 
+> Do you think the beeps were in-sync or out-of-sync with your heartbeat? 
+> *_Click on the button._*
+
+> And how confident are you from 0 to 100? 
+> *_Enter their response._*  
+
+***
+# Output
+The task generates a structured TSV file (`sub-###__hdt_breath_hold.tsv`) containing:
+- Participant ID
+- Date (YYYY-MM-DD)
+- Time (HH:MM:SS)
+- Condition (training / breath hold/ no breath hold)
+- Trial
+- Delay	
+- Button	
+- Response_code	(1 = in-sync, 0 = out-of-sync)
+- Confidence
+
+It will be saved in the `beh` directory:
+```
+Raw_data/
+  └── sub-###/
+      └── ses-##/
+          ├── beh/
+          │   └── sub-###__hdt_breath_hold.tsv
+          ├── physio/
+          └── logs/
+```
