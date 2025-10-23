@@ -15,4 +15,4 @@ Savage, H.S., Critchley, H.D., Hickman, L.J., Longley, B.F., Hian, W.L.P., Dalma
 *_*Please note that this is a pre-printed manuscript that has not (yet!) completed peer review._*
 
 
-We have a page with ❗️[trouble shooting](LINK)❗️ solutions for issues we encountered. 
+We have a page with ❗️[trouble shooting](https://github.com/Hannah-Savage/Wiki_draft/wiki/%E2%9D%97-Troubleshooting)❗️ solutions for issues we encountered. 
