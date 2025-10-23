@@ -27,13 +27,13 @@ The Em-Body Study Toolkit is a comprehensive Python package that streamlines the
 
 This project is licensed under [LICENSE TYPE] - see the [LICENSE](LICENSE) file for details.
 
-## 🏆 Citation
+## 📓 Citation
 
 If you use Em-Body Toolkit in your research, please cite:
 ```bibtex
 [CITATION PLACEHOLDER]
 ```
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
-[ACKNOWLEDGMENTS PLACEHOLDER]
+<img width="1125" height="255" alt="image" src="https://github.com/user-attachments/assets/29427ccd-b39d-466e-a8cc-eb8070f60b79" />
