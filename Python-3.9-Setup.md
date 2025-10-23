@@ -6,7 +6,7 @@ Here's how you can do it:
 
 1. Install Python 3.9:
 
-> Download and install Python 3.9 from [the official Python website](https://www.python.org/downloads/release/python-3913/)
+> Download and install Python 3.9 from [the official Python website](https://www.python.org/downloads/release/python-3913/).
 
 2.  Create a virtual environment using Python 3.9:
 
