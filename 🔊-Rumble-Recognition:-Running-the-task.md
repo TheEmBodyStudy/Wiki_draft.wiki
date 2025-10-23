@@ -58,9 +58,15 @@ Read the instructions on the screen. Make sure you have control of the keyboard,
 Progress through the task, as directed on the screen. 
 
 # Output
-Running the task should generate in the specified directory: 
-- rumble_recognition.log
-- sub-###_rumble_recognition.tsv
+The task generates a structured TSV file (`sub-###_rumble_recognition.tsv`) containing:
+- Participant ID
+- Date (YYYY-MM-DD)
+- Time (HH:MM:SS)
+- Trial	
+- Participant_Sound_Loc	(which sound was the live sound)
+- Button (which button was selected)
+- Response_code	(button re-coded to 1 or 2)
+- Confidence
 
 It will be saved in the `beh` directory:
 ```
