@@ -3,21 +3,24 @@
 
 The Em-Body Study Toolkit is a comprehensive Python package that streamlines the deployment and analysis of interoception and emotion experiments. This toolbox has been created by the [Clinical and Affective Neuroscience Group at UCL](https://www.ucl.ac.uk/brain-sciences/icn/research/research-groups/clinical-and-affective-neuroscience#:~:text=Clinical%20and%20Affective%20Neuroscience%20Research,heart%2Dbrain%20interactions%20and%20interoception.) ([Prof. Sarah Garfinkel](https://profiles.ucl.ac.uk/78431-sarah-garfinkel)), and is supported by funding from the [Wellcome Trust](https://wellcome.org/).
 
-## ✨ Features
+## <img width="38" height="32" alt="EMBODY_logo" src="https://github.com/user-attachments/assets/dfe7adde-4d59-4360-8a90-6bdc69528c28" /> Features
 
-### 🎮 Task Deployment
-- **Ready-to-Run Tasks**: Built with PsychoPy for precise stimulus timing
-- **Hardware Integration**: Seamless connection with physiological recording devices
+### 🖥️ Task Deployment
+- **Ready-to-Run Interoception and Physiological Reactivity Tasks**: Deployed by PsychoPy
+- **Hardware Integration**: Seamless connection with physiological recording devices (CED equipment)
 - **Flexible Configuration**: Easy customization of experimental parameters
-- **Automated Data Management**: Standardized file naming and organization
+- **Automated Data Management**: Standardized (BIDS compatible) file naming, saving and organization
 
-### 🔬 Preprocessing Pipeline
+### 👩‍💻 Preprocessing Pipeline
+- **Automated Workflows**: Standardized preprocessing routines for each task and data-type (manual settings possible)
 - **Multi-Signal Processing**: ECG, EGG, respiratory, and behavioral data
-- **Quality Control**: Interactive visualization and validation tools
-- **Automated Workflows**: Standardized preprocessing routines
+- **Quality Control**: Detailed QC reports with manual 
 - **Batch Processing**: Handle single or multiple subjects efficiently
 
-## 🚀 Getting Started
+## <img width="38" height="32" alt="EMBODY_logo" src="https://github.com/user-attachments/assets/dfe7adde-4d59-4360-8a90-6bdc69528c28" /> Getting Started
+
+> [!TIP] 
+> Make sure Python 3.9 is installed and set as your interpreter. [Learn how to set Python 3.9 as your environment](./Python39-Setup)
 
 ```bash
 # Create and activate virtual environment (requires Python 3.9)
@@ -28,13 +31,18 @@ python -m venv .venv
 pip install -r requirements.txt
 
 # Launch Task Deployment toolkit from PsychoPy
-python embody_start.py
+🚀 Open PsychoPy, add embody_start.py to the Runner, then press the green Run / Go button to start the Task Deployment toolkit.
 ```
 
-> [!TIP] 
-> Make sure Python 3.9 is installed and set as your interpreter. [Learn how to set Python 3.9 as your environment](./Python39-Setup)
+<img width="375" height="169.3" alt="image" src="https://github.com/user-attachments/assets/c37fad96-8d7b-4790-b2bf-3afb3b313363" />
 
-## 📚 Available Tasks
+
+```bash
+# Launch Preprocessing toolkit (from the command line)
+🚀 python prepro_gui_new.py
+```
+
+## <img width="38" height="32" alt="EMBODY_logo" src="https://github.com/user-attachments/assets/dfe7adde-4d59-4360-8a90-6bdc69528c28" /> Available Tasks
 
 ### Interoception Assessment
 1. 🔊 **Rumble Recognition Task**
@@ -85,9 +93,7 @@ python embody_start.py
   - Volume calibration
   - Pattern analysis
 
-### Quality Control
-- 📑 Detailed QC reports
-- 🔄 Manual override options
+
 
 [Learn More About Preprocessing →](wiki/preprocessing/overview.md)
 
