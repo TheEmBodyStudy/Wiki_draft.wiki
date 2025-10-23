@@ -17,3 +17,13 @@ If the countdown does not start when you start the calibration (i.e. is “stuck
 devices = sd.query_devices()
 print(devices)
 ```
+***
+## ❤️ [Heartbeat Discrimination Task with and without Breath Hold](https://github.com/Hannah-Savage/Wiki_draft/wiki/%E2%9D%A4%EF%B8%8F--Heartbeat-Discrimination-Task-with-and-without-Breath-Hold)
+***
+## 🫁 [Respiratory Resistance Sensitivity Task (RRST)](https://github.com/embodied-computation-group/RespiroceptionMethodsPaper)
+***
+## 🫁 [Affective Respiratory Task (ART)](https://github.com/Hannah-Savage/Wiki_draft/wiki/%F0%9F%AB%81-Affective-Respiratory-Task-(ART))
+***
+## 🧍 [Active Stand](https://github.com/Hannah-Savage/Wiki_draft/wiki/%F0%9F%A7%8D-Active-Stand)
+***
+## 🎥 [Emotion Task](https://github.com/Hannah-Savage/Wiki_draft/wiki/link)
