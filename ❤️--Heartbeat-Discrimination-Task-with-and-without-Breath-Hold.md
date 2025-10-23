@@ -9,4 +9,4 @@ A forced choice task measuring cardiac interoception where participants discrimi
 
 ℹ️ [Additional Information](Link)
 
-We have a page with ❗️[trouble shooting](https://github.com/Hannah-Savage/Wiki_draft/wiki/LINK)❗️ solutions for issues we encountered.
+We have a page with ❗️[troubleshooting](https://github.com/Hannah-Savage/Wiki_draft/wiki/%E2%9D%97-Troubleshooting#%EF%B8%8F-heartbeat-discrimination-task-with-and-without-breath-hold) solutions for issues we encountered.
