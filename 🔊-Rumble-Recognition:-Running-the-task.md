@@ -30,7 +30,7 @@ Psychophysiology recording
 
 ***
 
-# Running the task: 
+# Running the task 
 Select the task from the PsychoPy Runner window and press PLAY.
 
 Read the instructions on the screen. Make sure you have control of the keyboard, and are clicking through yourself (i.e. do not let the participant press enter).
@@ -50,6 +50,8 @@ Read the instructions on the screen. Make sure you have control of the keyboard,
 > Well done. Now we will do a practice trial. It’s really important you stay quiet and still throughout, even when making your responses, but this is your chance to ask any questions before we begin the real thing. 
 
 > *_Press ENTER to start the training._*
+
+***
 
 > We will start the real task now. You will do this 10 times now, so remember to stay quiet and still throughout, even when making your responses, and if you need to shuffle or ask a question, please wait until you are told to take the first drink.
 
