@@ -1,6 +1,6 @@
 # Equipment:
 ### 🛏️ Camping bed 
-We use [this one](https://www.amazon.co.uk/dp/B0DZH7PX18/?tag=yaptor01-21)
+We use [this one](https://www.amazon.co.uk/dp/B0F4WPJ8DH?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_1)
 
 ### 🌡️Physiological Recording Equipment
 We use equipment from [CED](https://ced.co.uk/).
