@@ -1,17 +1,14 @@
 The Active Stand Test is a diagnostic procedure designed to assess orthostatic intolerance. The protocol involves participants lying horizontally for 2 minutes before standing for 3 minutes while physiological responses are monitored. Participants verbally report any physiological symptoms they experience throughout.
 
-# Equipment:
-### 🛏️ Camping bed 
-We use [this one](https://www.amazon.co.uk/dp/B0DZH7PX18/?tag=yaptor01-21)
+🖥️[Equipment and Installation](https://github.com/Hannah-Savage/Wiki_draft/wiki/Active-Stand:-Equipment-and-Installation)
 
-### 🌡️Physiological Recording Equipment
-We use equipment from [CED](https://ced.co.uk/).
-* [1902 isolated pre-amplifier](https://ced.co.uk/products/1902in)
-* [Power1401-3A](https://ced.co.uk/products/pow3in)
-* Laptop running [Spike2](https://ced.co.uk/products/spkovin)
+▶️[Running the task](link)
+
+ℹ️ [Additional Information](link)
 
 
-***
+We have a page with ❗️[trouble shooting](https://github.com/Hannah-Savage/RumbleRecognition/wiki/Trouble-Shooting)❗️ solutions for issues we encountered.
+
 
 # Task Implementation
 ### Core Files
@@ -28,19 +25,6 @@ The task generates a structured TSV file (`sub-###_active_stand.tsv`) containing
   - Timepoint
   - Time (seconds)
   - Timepoint Label
-
-## Protocol Structure
-
-### Phase 1: Horizontal Position
-- Duration: 2 minutes
-- Position: Lying horizontal on camping bed
-- Continuous physiological recording
-
-### Phase 2: Standing Position
-- Duration: 3 minutes
-- Position: Standing
-- Continuous monitoring
-- Automated timing sequence
 
 ## Data Structure
 ```
