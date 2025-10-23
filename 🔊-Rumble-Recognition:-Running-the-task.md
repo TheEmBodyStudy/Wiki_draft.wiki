@@ -63,7 +63,7 @@ Running the task should generate in the specified directory:
 - sub-###_rumble_recognition.tsv
 
 It will be saved in the `beh` directory:
-
+```
 Raw_data/
   └── sub-###/
       └── ses-##/
@@ -71,3 +71,4 @@ Raw_data/
           │   └── sub-###_rumble_recognition.tsv
           ├── physio/
           └── logs/
+```
