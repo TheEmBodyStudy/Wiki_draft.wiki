@@ -57,7 +57,7 @@ Read the instructions on the screen. Make sure you have control of the keyboard,
 
 Progress through the task, as directed on the screen. 
 
-### Output
+# Output
 Running the task should generate in the specified directory: 
 - rumble_recognition.log
 - sub-###_rumble_recognition.tsv
