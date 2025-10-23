@@ -15,4 +15,5 @@ If the countdown does not start when you start the calibration (i.e. is “stuck
 *_Solution:_* Within PsychoPy run:
 
 `devices = sd.query_devices()`
+
 `print(devices)`
