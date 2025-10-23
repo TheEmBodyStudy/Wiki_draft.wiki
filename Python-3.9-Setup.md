@@ -48,8 +48,13 @@ pip install ipykernel
 python -m ipykernel install --user --name=myenv --display-name "Python 3.9 (myenv)"
 ```
 > Select the new kernel in Jupyter Notebook:
+
 >> Open Jupyter Notebook.
+
 >> Go to the Kernel menu
+
 >> Select Change kernel
->> Choose Python 3.9 (myenv). 
+
+>> Choose Python 3.9 (myenv) 
+
 > Now, your Jupyter Notebook will use Python 3.9 for this instance. You can verify the Python version by running the following code in a notebook cell:
