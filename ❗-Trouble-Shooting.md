@@ -13,7 +13,7 @@ If the countdown does not start when you start the calibration (i.e. is “stuck
 
 ### ❗ PsychoPy can't find the stethoscope device
 *_Solution:_* Within PsychoPy run:
-
-`devices = sd.query_devices()`
-
-`print(devices)`
+```
+devices = sd.query_devices()
+print(devices)
+```
