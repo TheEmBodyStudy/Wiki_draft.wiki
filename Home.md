@@ -3,7 +3,7 @@
 
 The Em-Body Study Toolkit is a comprehensive Python package that streamlines the deployment and analysis of interoception and emotion experiments. This toolbox has been created by the [Clinical and Affective Neuroscience Group at UCL](https://www.ucl.ac.uk/brain-sciences/icn/research/research-groups/clinical-and-affective-neuroscience#:~:text=Clinical%20and%20Affective%20Neuroscience%20Research,heart%2Dbrain%20interactions%20and%20interoception.) ([Prof. Sarah Garfinkel](https://profiles.ucl.ac.uk/78431-sarah-garfinkel)), and is supported by funding from the [Wellcome Trust](https://wellcome.org/).
 
-## <img width="38" height="32" alt="EMBODY_logo" src="https://github.com/user-attachments/assets/dfe7adde-4d59-4360-8a90-6bdc69528c28" /> Features
+## Features
 
 ### 🖥️ Task Deployment
 - [**Ready-to-Run Interoception and Physiological Reactivity Tasks**](https://github.com/Hannah-Savage/Wiki_draft/wiki/The-Em%E2%80%90Body-Study-Tasks): Deployed by PsychoPy
