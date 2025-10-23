@@ -1,6 +1,6 @@
 The Active Stand Test is a diagnostic procedure designed to assess orthostatic intolerance. The protocol involves participants lying horizontally for 2 minutes before standing for 3 minutes while physiological responses are monitored. Participants verbally report any physiological symptoms they experience throughout.
 
-🖥️[Equipment and Installation](https://github.com/Hannah-Savage/Wiki_draft/wiki/Active-Stand:-Equipment-and-Installation)
+🖥️[Equipment and Installation](https://github.com/Hannah-Savage/Wiki_draft/wiki/%F0%9F%A7%8D-Active-Stand:-Equipment-and-Installation)
 
 ▶️[Running the task](https://github.com/Hannah-Savage/Wiki_draft/wiki/%F0%9F%A7%8D-Active-Stand:-Running-the-task)
 
