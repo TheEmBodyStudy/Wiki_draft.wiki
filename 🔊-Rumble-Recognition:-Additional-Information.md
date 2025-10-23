@@ -1,4 +1,4 @@
-# Additional Information: 
+# Additional Information
 ### Subjective Ratings
 *_In Task Questions:_*
 
