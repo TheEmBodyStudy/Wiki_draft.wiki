@@ -4,13 +4,13 @@
 
 Rumble Recognition is a two-interval forced choice task that assesses gastrointestinal interoception by having participants judge which of two audio clips contains live gastrointestinal sounds. One audio clip is played in real-time, while the alternative is pre-recorded. Participants provide confidence ratings per trial, and subjective reports throughout.
 
-[Read More →](https://github.com/Hannah-Savage/RumbleRecognition/wiki)
+[Read More →](https://github.com/Hannah-Savage/Wiki_draft/wiki/%F0%9F%94%8A-Rumble-Recognition)
 
 ### ❤️ [**Heartbeat Discrimination Task with and without Breath Hold**]()
 
 A forced choice task measuring cardiac interoception where participants discriminate between tones played either synchronously (250ms after R-wave) or delayed (500ms after R-wave) relative to their heartbeats. The task incorporates a novel breath hold manipulation on 50% of trials.
 
-[Read More →](wiki/tasks/heartbeat-task.md)
+[Read More →](https://github.com/Hannah-Savage/Wiki_draft/wiki/%E2%9D%A4%EF%B8%8F--Heartbeat-Discrimination-Task-with-and-without-Breath-Hold)
 
 ### 🫁 [**Respiratory Resistance Sensitivity Task (RRST)**](link)
 
