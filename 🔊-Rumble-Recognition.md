@@ -8,7 +8,7 @@ Rumble Recognition is a two-interval forced choice task that assesses gastrointe
 
 ℹ️  [Additional Information](https://github.com/Hannah-Savage/Wiki_draft/wiki/%F0%9F%94%8A-Rumble-Recognition:-Additional-Information)
 
-We have a page with ❗️[troubleshooting](https://github.com/Hannah-Savage/Wiki_draft/wiki/%E2%9D%97-Troubleshooting) solutions for issues we encountered. 
+We have a page with ❗️[troubleshooting](https://github.com/Hannah-Savage/Wiki_draft/wiki/%E2%9D%97-Troubleshooting#-rumble-recognition) solutions for issues we encountered. 
 
 ***
 If you use this task please consider citing the following publication*:
