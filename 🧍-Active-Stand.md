@@ -2,7 +2,7 @@ The Active Stand Test is a diagnostic procedure designed to assess orthostatic i
 
 🖥️[Equipment and Installation](https://github.com/Hannah-Savage/Wiki_draft/wiki/Active-Stand:-Equipment-and-Installation)
 
-▶️[Running the task](link)
+▶️[Running the task](https://github.com/Hannah-Savage/Wiki_draft/wiki/%F0%9F%A7%8D-Active-Stand:-Running-the-task)
 
 ℹ️ [Additional Information](link)
 
