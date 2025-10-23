@@ -6,7 +6,7 @@ Rumble Recognition is a two-interval forced choice task that assesses gastrointe
 
 [Read More →](https://github.com/Hannah-Savage/RumbleRecognition/wiki)
 
-### ❤️ [**Heartbeat Discrimination Task**]()
+### ❤️ [**Heartbeat Discrimination Task with and without Breath Hold**]()
 
 A forced choice task measuring cardiac interoception where participants discriminate between tones played either synchronously (250ms after R-wave) or delayed (500ms after R-wave) relative to their heartbeats. The task incorporates a novel breath hold manipulation on 50% of trials.
 
