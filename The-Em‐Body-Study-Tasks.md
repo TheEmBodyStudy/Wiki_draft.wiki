@@ -20,7 +20,7 @@ A task to quantify respiratory interoception and metacognition
 
 ### 🫁 [**Affective Respiratory Task (ART)**](link)
 
-A systematic assessment of emotion-breathing interactions, measuring affective sensations during different respiratory intensities.
+A systematic assessment of emotion-breathing interactions, measuring affective sensations during different respiratory occlusion intensities and durations.
 
 [Read More →](link)
 
