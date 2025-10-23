@@ -22,7 +22,7 @@
 
 > 🎥 [Emotion Task](link)
 
->❗[Trouble Shooting](https://github.com/Hannah-Savage/Wiki_draft/wiki/%E2%9D%97-Trouble-Shooting)
+>❗[Trouble Shooting](https://github.com/Hannah-Savage/Wiki_draft/wiki/%E2%9D%97-Troubleshooting)
 
 ---
 
