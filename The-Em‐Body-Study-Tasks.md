@@ -39,3 +39,6 @@ The Active Stand Test is a diagnostic procedure designed to assess orthostatic i
 An emotion regulation paradigm where participants view 30-second blocks of negative or neutral videos under 3 different instruction conditions; watch, immerse or distance while physiological responses are monitored.
 
 [Read More →](link)
+
+***
+Want to modify something, or understand the code? You can find a diagram of the software architecture [here](https://github.com/Hannah-Savage/Wiki_draft/wiki/The-Em%E2%80%90Body-Study-Tasks:-Software-Architecture).
