@@ -22,7 +22,7 @@
 
 > 🎥 [Emotion Task](link)
 
-❗[Trouble Shooting](Trouble_Shooting)
+>❗[Trouble Shooting](Trouble_Shooting)
 
 ---
 
