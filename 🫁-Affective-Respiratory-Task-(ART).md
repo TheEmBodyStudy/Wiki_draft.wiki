@@ -8,4 +8,4 @@ A systematic assessment of emotion-breathing interactions, measuring affective s
 
 ℹ️ [Additional Information](https://github.com/Hannah-Savage/Wiki_draft/wiki/Link)
 
-We have a page with ❗️[trouble shooting](https://github.com/Hannah-Savage/Wiki_draft/wiki/%E2%9D%97-Troubleshooting#-affective-respiratory-task-art)❗️ solutions for issues we encountered.
+We have a page with ❗️[troubleshooting](https://github.com/Hannah-Savage/Wiki_draft/wiki/%E2%9D%97-Troubleshooting#-affective-respiratory-task-art) solutions for issues we encountered.
