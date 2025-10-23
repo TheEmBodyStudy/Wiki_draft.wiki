@@ -36,4 +36,4 @@ If you use Em-Body Toolkit in your research, please cite:
 
 ## Acknowledgments
 
-<img width="1125" height="255" alt="image" src="https://github.com/user-attachments/assets/29427ccd-b39d-466e-a8cc-eb8070f60b79" />
+<img width="1040" height="220" alt="image" src="https://github.com/user-attachments/assets/29427ccd-b39d-466e-a8cc-eb8070f60b79" />
