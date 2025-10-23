@@ -2,22 +2,22 @@
 
 [<img width="19" height="16" alt="EMBODY_logo" src="https://github.com/user-attachments/assets/dfe7adde-4d59-4360-8a90-6bdc69528c28" /> Welcome](Home)
 
-🐍[Python 3.9 Setup](Python39-Setup)
+🚀[**Getting Started**](Getting-Started)
 
-🚀[Getting Started](Getting-Started)
+> 🐍[Python 3.9 Setup](Python39-Setup)
 
-🖥️ [The Em-Body Study Tasks](https://github.com/Hannah-Savage/Wiki_draft/wiki/The-Em%E2%80%90Body-Study-Tasks)
-> 🔊 [**Rumble Recognition**](https://github.com/Hannah-Savage/RumbleRecognition/wiki)
+🖥️ [**The Em-Body Study Tasks**](https://github.com/Hannah-Savage/Wiki_draft/wiki/The-Em%E2%80%90Body-Study-Tasks)
+> 🔊 [Rumble Recognition](https://github.com/Hannah-Savage/RumbleRecognition/wiki)
  
-> ❤️ [**Heartbeat Discrimination Task with and without Breath Hold**]()
+> ❤️ [Heartbeat Discrimination Task with and without Breath Hold](LINK)
 
-> 🫁 [**Respiratory Resistance Sensitivity Task (RRST)**](link)
+> 🫁 [Respiratory Resistance Sensitivity Task (RRST)](link)
 
-> 🫁 [**Affective Respiratory Task (ART)**](link)
+> 🫁 [Affective Respiratory Task (ART)](link)
 
-> 🧍 [**Active Stand Test**](link)
+> 🧍 [Active Stand Test](link)
 
-> 🎥 [**Emotion Task**](link)
+> 🎥 [Emotion Task](link)
 
 ⚙️[Usage Guide](Usage)
 
