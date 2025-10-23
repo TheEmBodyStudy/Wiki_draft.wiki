@@ -1,5 +1,4 @@
-# Additional Information
-### Subjective Ratings
+## Subjective Ratings
 *_In Task Questions:_*
 
 Prior to commencing the task, and at the conclusion of each block task participants responded to the following statements: 
@@ -21,7 +20,7 @@ At the conclusion of the task participants responded to the following statements
 * Drink 2 was – [Very unpleasant – Very pleasant]
 
 ***
-### Nutritional Content of Drinks
+## Nutritional Content of Drinks
 *_Sparkling Water_*
 
 ![image](https://github.com/user-attachments/assets/4fcebccb-6c78-4ebf-8506-d7ededccd461)
