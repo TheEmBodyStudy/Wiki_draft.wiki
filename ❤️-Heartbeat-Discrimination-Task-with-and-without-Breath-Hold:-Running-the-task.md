@@ -2,7 +2,7 @@
 This task requires a specific set up in Spike - the code that plays the tones relative to the detected R-peak. After you have loaded the appropriate configuration file, *_do not open a new data file_*. Rather, load and run the Spike code `Cardiac_tones_0104`. Use the `Start Sample` to begin recording. Adjust the threshold for peak detection such that the R-peak is discriminated, and there is a single trigger per peak. It should look something like this: [ADD PICTURE].
 
 ***
-# Running the task: 
+# Running the task 
 1. Launch `embody_start.py` in PsychoPy
 2. Enter participant details
 3. Select save directory
