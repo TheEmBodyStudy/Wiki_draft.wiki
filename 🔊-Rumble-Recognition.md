@@ -8,11 +8,13 @@ Rumble Recognition is a two-interval forced choice task that assesses gastrointe
 
 ℹ️  [Additional Information](https://github.com/Hannah-Savage/Wiki_draft/wiki/%F0%9F%94%8A-Rumble-Recognition:-Additional-Information)
 
-If you use this task please cite the following publication*:
+We have a page with ❗️[troubleshooting](https://github.com/Hannah-Savage/Wiki_draft/wiki/%E2%9D%97-Troubleshooting) solutions for issues we encountered. 
+
+***
+If you use this task please consider citing the following publication*:
 
 Savage, H.S., Critchley, H.D., Hickman, L.J., Longley, B.F., Hian, W.L.P., Dalmaijer, E.S., Nord, C.L., & Garfinkel, S.N. (2025). Rumble Recognition: a gastrointestinal sound discrimination task to measure gastrointestinal interoception. PsyArXiv. doi: [10.31234/osf.io/2dpjy_v1](https://doi.org/10.31234/osf.io/2dpjy_v1)
 
 *_*Please note that this is a pre-printed manuscript that has not (yet!) completed peer review._*
 
 
-We have a page with ❗️[trouble shooting](https://github.com/Hannah-Savage/Wiki_draft/wiki/%E2%9D%97-Troubleshooting)❗️ solutions for issues we encountered. 
