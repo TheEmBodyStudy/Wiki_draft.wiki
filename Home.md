@@ -13,8 +13,8 @@ The Em-Body Study Toolkit is a comprehensive Python package that streamlines the
 
 ### 👩‍💻 Preprocessing Pipeline
 - **Automated Workflows**: Standardized preprocessing routines for each task and data-type (manual settings possible)
-- **Multi-Signal Processing**: ECG, EGG, respiratory, and behavioral data
-- **Quality Control**: Detailed QC reports with manual 
+- **Multi-Signal Processing**: Physiology and behavioural data
+- **Quality Control**: Detailed QC reports
 - **Batch Processing**: Handle single or multiple subjects efficiently
 ## 🛠️ Support
 
