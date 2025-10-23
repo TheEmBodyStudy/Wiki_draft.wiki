@@ -17,39 +17,6 @@ The Em-Body Study Toolkit is a comprehensive Python package that streamlines the
 - **Quality Control**: Detailed QC reports with manual 
 - **Batch Processing**: Handle single or multiple subjects efficiently
 
-## <img width="38" height="32" alt="EMBODY_logo" src="https://github.com/user-attachments/assets/dfe7adde-4d59-4360-8a90-6bdc69528c28" /> Available Tasks
-
-### Interoception Assessment
-1. 🔊 **Rumble Recognition Task**
-   - Gastrointestinal interoception assessment
-   - Stethoscope-based sound recording
-   - Confidence and subjective ratings
-   - [Read More →](wiki/tasks/rumble-recognition.md)
-
-2. ❤️ **Heartbeat Discrimination Task with and without Breath hold**
-   - Breathhold condition
-   - ECG synchronization
-   - [Read More →](wiki/tasks/heartbeat-task.md)
-
-3. 🫁 **Respiratory Tasks**
-   - Resistance Sensitivity Testing (RRST)
-   - Affective Respiratory Task (ART)
-   - Breathing pattern analysis
-   - [Read More →](wiki/tasks/respiratory-tasks.md)
-
-### Physiological Response Tasks
-4. 🔄 **Active Stand Test**
-   - Orthostatic challenge protocol
-   - Multi-modal physiological recording
-   - Continuous blood pressure monitoring
-   - [Read More →](wiki/tasks/active-stand.md)
-
-5. 🎭 **Emotion Assessment**
-   - Video-based emotion regulation
-   - Social evaluative threat paradigm
-   - Real-time affect rating
-   - [Read More →](wiki/tasks/emotion-tasks.md)
-
 ## 🔧 Preprocessing Features
 
 ### Signal Processing
