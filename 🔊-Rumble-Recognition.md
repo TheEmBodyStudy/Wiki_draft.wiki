@@ -12,7 +12,7 @@ If you use this task please cite the following publication*:
 
 Savage, H.S., Critchley, H.D., Hickman, L.J., Longley, B.F., Hian, W.L.P., Dalmaijer, E.S., Nord, C.L., & Garfinkel, S.N. (2025). Rumble Recognition: a gastrointestinal sound discrimination task to measure gastrointestinal interoception. PsyArXiv. doi: [10.31234/osf.io/2dpjy_v1](https://doi.org/10.31234/osf.io/2dpjy_v1)
 
-*_Please note that this is a pre-printed manuscript that has not (yet!) completed peer review._*
+*_*Please note that this is a pre-printed manuscript that has not (yet!) completed peer review._*
 
 
 We have a page with ❗️[trouble shooting](LINK)❗️ solutions for issues we encountered. 
