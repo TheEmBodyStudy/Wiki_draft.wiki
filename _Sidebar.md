@@ -7,6 +7,17 @@
 🚀[Getting Started](Getting-Started)
 
 🖥️ [The Em-Body Study Tasks](https://github.com/Hannah-Savage/Wiki_draft/wiki/The-Em%E2%80%90Body-Study-Tasks)
+> 🔊 [**Rumble Recognition**](https://github.com/Hannah-Savage/RumbleRecognition/wiki)
+ 
+> ❤️ [**Heartbeat Discrimination Task with and without Breath Hold**]()
+
+> 🫁 [**Respiratory Resistance Sensitivity Task (RRST)**](link)
+
+> 🫁 [**Affective Respiratory Task (ART)**](link)
+
+> 🧍 [**Active Stand Test**](link)
+
+> 🎥 [**Emotion Task**](link)
 
 ⚙️[Usage Guide](Usage)
 
