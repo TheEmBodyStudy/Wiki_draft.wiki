@@ -1,6 +1,8 @@
 A systematic assessment of emotion-breathing interactions, measuring affective sensations during different respiratory occlusion intensities and durations.
 
-💻[Equipment and Installation](🫁 Affective Respiratory Task (ART): Equipment and Installation)
+🔢 [Task Structure](LINK)
+
+💻[Equipment and Installation](https://github.com/Hannah-Savage/Wiki_draft/wiki/%F0%9F%AB%81-Affective-Respiratory-Task-(ART):-Equipment-and-Installation)
 
 ▶️[Running the task](🫁 Affective Respiratory Task (ART): Running the task)
 
