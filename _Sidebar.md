@@ -24,7 +24,7 @@
 
 ⚙️[Usage Guide](Usage)
 
-❓[FAQ](FAQ)
+❗❓[Trouble Shooting](Trouble_Shooting)
 
 ---
 
