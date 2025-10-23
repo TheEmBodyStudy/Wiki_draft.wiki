@@ -14,7 +14,7 @@
  
 > ❤️ [Heartbeat Discrimination Task with and without Breath Hold](LINK)
 
-> 🫁 [Respiratory Resistance Sensitivity Task (RRST)](link)
+> 🫁 [Respiratory Resistance Sensitivity Task (RRST)](https://github.com/embodied-computation-group/RespiroceptionMethodsPaper)
 
 > 🫁 [Affective Respiratory Task (ART)](link)
 
