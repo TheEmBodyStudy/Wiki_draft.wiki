@@ -1,4 +1,4 @@
-# Equipment:
+# Equipment
 ### 🩺 Electronic Stethoscope 
 We use the [Thinklabs One electronic stethoscope](https://www.thinklabs.com/stethoscopes). Additionally, you will need:
 * USB Audio Device with separate Mic and Headphone jacks 
@@ -16,7 +16,7 @@ We use equipment from [CED](https://ced.co.uk/).
 
 ***
 
-# Installation:
+# Installation
 
 ### 🖥️ Task Code: 
 To run this task you will need to install [PsychoPy](https://www.psychopy.org/download.html) (we ran version 2023.1.3), and [download and install The Em-Body Toolkit](LINK)
