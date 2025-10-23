@@ -1,0 +1,9 @@
+A forced choice task measuring cardiac interoception where participants discriminate between tones played either synchronously (250ms after R-wave) or delayed (500ms after R-wave) relative to their heartbeats. The task incorporates a novel breath hold manipulation on 50% of trials.
+
+💻[Equipment and Installation](LINK)
+
+▶️[Running the task](Link)
+
+ℹ️ [Additional Information](Link)
+
+We have a page with ❗️[trouble shooting](https://github.com/Hannah-Savage/Wiki_draft/wiki/LINK)❗️ solutions for issues we encountered.
