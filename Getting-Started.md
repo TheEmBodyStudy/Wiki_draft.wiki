@@ -13,5 +13,6 @@
 > [!TIP] 
 > Make sure Python 3.9 is installed, and activated. [Learn how to set Python 3.9 as your environment](https://github.com/Hannah-Savage/Wiki_draft/wiki/Python-3.9-Setup)
 ```
+(In VS Code)
 🚀 python prepro_gui_new.py
 ```
