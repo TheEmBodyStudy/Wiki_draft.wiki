@@ -8,7 +8,9 @@ Here's how you can do it:
 
 > Download and install Python 3.9 from [the official Python website](https://www.python.org/downloads/release/python-3913/).
 
-2.  Create a virtual environment using Python 3.9:
+2. Add the Python.exe path to the System Path
+
+3. Be in the folder that you want to create a new virtual environment in. Create a virtual environment using Python 3.9:
 
 > Open a terminal or command prompt.
 > Navigate to the directory where you want to create the virtual environment.
@@ -17,6 +19,14 @@ python3.9 -m venv myenv
 *_(OR)_*
 py -3.9 -m venv .venv
 ```
+
+
+OR 
+
+In VSCode:
+Open the Command Palette (Ctrl+Shift+P), start typing the Python: Create Environment command to search, and then select the command. The command presents a list of environment types, Venv or Conda. For this example, select Venv. Create Environment dropdown. The command then presents a list of interpreters that can be used for your project. Select the interpreter you installed at the beginning of the tutorial. Virtual environment interpreter selection
+
+
 3. Activate the virtual environment:
 
 >> On Windows:
