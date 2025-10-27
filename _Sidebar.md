@@ -4,7 +4,7 @@
 
 🚀[**Getting Started**](Getting-Started)
 
-> 🐍[Python 3.9 Setup](Python39-Setup)
+> 🐍[Python 3.9 Setup](https://github.com/Hannah-Savage/Wiki_draft/wiki/Python-3.9-Setup)
 
 
 ---
