@@ -2,7 +2,7 @@
 # <img width="38" height="32" alt="EMBODY_logo" src="https://github.com/user-attachments/assets/dfe7adde-4d59-4360-8a90-6bdc69528c28" /> Getting Started
 
 > [!TIP] 
-> Make sure Python 3.9 is installed and set as your interpreter. [Learn how to set Python 3.9 as your environment](./Python39-Setup)
+> Make sure Python 3.9 is installed and set as your interpreter. [Learn how to set Python 3.9 as your environment](https://github.com/Hannah-Savage/Wiki_draft/wiki/Python-3.9-Setup)
 
 ```bash
 # Create and activate virtual environment (requires Python 3.9)
