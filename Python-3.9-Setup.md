@@ -10,45 +10,49 @@ Here's how you can do it:
 
 2. Add the Python.exe path to the System Path
 
-3. Be in the folder that you want to create a new virtual environment in. Create a virtual environment using Python 3.9:
+> Find Python's install path, copy it, add to PATH in Windows environment variables. [More info here.](https://realpython.com/add-python-to-path/#how-to-add-python-to-path-on-windows)
 
+3. Create a virtual environment using Python 3.9:
+
+> IN TERMINAL:
 > Open a terminal or command prompt.
 > Navigate to the directory where you want to create the virtual environment.
 ```
-python3.9 -m venv myenv
+python3.9 -m venv .venv
 *_(OR)_*
 py -3.9 -m venv .venv
 ```
 
-
-OR 
-
-In VSCode:
+> IN VS_CODE: 
+> Open a terminal or command prompt.
 Open the Command Palette (Ctrl+Shift+P), start typing the Python: Create Environment command to search, and then select the command. The command presents a list of environment types, Venv or Conda. For this example, select Venv. Create Environment dropdown. The command then presents a list of interpreters that can be used for your project. Select the interpreter you installed at the beginning of the tutorial. Virtual environment interpreter selection
 
-
-3. Activate the virtual environment:
+4. Activate the virtual environment:
 
 >> On Windows:
 
 ```
-myenv\Scripts\activate
+.venv\Scripts\activate
 ```
 
 >> On macOS and Linux:
 
 ```
-source myenv/bin/activate
+source .venv/bin/activate
 ```
 
-4. Install the required packages:
+5. Install the required packages:
 
 ```
+*_One package at a time_* 
 pip install sonpy
+
+*_Bulk Import_*
 pip install -r requirements.txt
+pip install seaborn==0.13.2 #You have to install this separately later, otherwise incompatibilities arise.
 ```
 
-5. If you want to run a Jupyter Notebook kernel within virtual environment:
+**If you want to run a Jupyter Notebook kernel within virtual environment:
 > Install the ipykernel package in the virtual environment:
 ```
 pip install ipykernel
@@ -65,6 +69,6 @@ python -m ipykernel install --user --name=myenv --display-name "Python 3.9 (myen
 
 >> Select Change kernel
 
->> Choose Python 3.9 (myenv) 
+>> Choose Python 3.9 (.venv) 
 
 > Now, your Jupyter Notebook will use Python 3.9 for this instance. You can verify the Python version by running the following code in a notebook cell:
