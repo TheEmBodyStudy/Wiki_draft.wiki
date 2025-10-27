@@ -10,7 +10,7 @@
 ---
 
 ### 🖥️ [**The Em-Body Study Tasks**](https://github.com/Hannah-Savage/Wiki_draft/wiki/The-Em%E2%80%90Body-Study-Tasks)
-> 🔊 [Rumble Recognition](https://github.com/Hannah-Savage/Wiki_draft/wiki/%F0%9F%94%8A-Rumble-Recognition)
+> <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/fb7254e8-d40c-44c4-9861-adf82c644ebb" /> [Rumble Recognition](https://github.com/Hannah-Savage/Wiki_draft/wiki/%F0%9F%94%8A-Rumble-Recognition)
  
 > ❤️ [Heartbeat Discrimination Task with and without Breath Hold](https://github.com/Hannah-Savage/Wiki_draft/wiki/%E2%9D%A4%EF%B8%8F--Heartbeat-Discrimination-Task-with-and-without-Breath-Hold)
 
@@ -26,6 +26,13 @@
 
 ---
 
-### 🛠️ Tools
-- [Launch Toolkit](embody_start.py)
-- [Preprocessing GUI](prepro_gui_new.py)
+### 🛠️ [**The Em-Body Study Pre-Processing Toolkit**]
+> ❤️ [ECG]()
+
+> <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/b0aeada8-ab9a-44ff-8ee5-e43f0b88744c" /> [EGG]()
+
+> 🫁 [Breathing Belts]()
+
+> 🔊 [Stethoscope]()
+
+> 🖱️[Behaviour]()
