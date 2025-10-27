@@ -26,7 +26,7 @@ Psychophysiology recording
 ***
 
 # Running the task 
-Select the task from the PsychoPy Runner window and press PLAY.
+Select the task from the Em-Body start menu.
 
 Read the instructions on the screen. Make sure you have control of the keyboard, and are clicking through yourself (i.e. do not let the participant press enter).
 ### Instructions: 
