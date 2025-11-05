@@ -28,17 +28,17 @@ This ensures we can align your idea with the Em-Body team’s roadmap and design
 ## 🧩 How to Contribute
 1. Reporting Bugs 🐞
 
-Check if the issue has already been reported. If not, open a new issue using the “Bug Report” template. Be clear and specific: include steps to reproduce, screenshots if helpful, and your environment details.
+> Check if the issue has already been reported. If not, open a new issue using the “Bug Report” template. Be clear and specific: include steps to reproduce, screenshots if helpful, and your environment details.
 
 2. Suggesting Enhancements 💡
 
-Open a discussion or feature request issue. Describe your idea and why it would be valuable. The Em-Body team will review and collaborate with you on next steps.
+> Open a discussion or feature request issue. Describe your idea and why it would be valuable. The Em-Body team will review and collaborate with you on next steps.
 
 3. Submitting Pull Requests 🚀
 
-Fork the repository and create a new branch for your changes. Follow existing code styles and conventions. Write clear commit messages (e.g., fix: corrected layout overflow on mobile). Test your changes locally before submitting.
+> Fork the repository and create a new branch for your changes. Follow existing code styles and conventions. Write clear commit messages (e.g., fix: corrected layout overflow on mobile). Test your changes locally before submitting.
 
-Once ready, open a pull request (PR) and describe what you changed and why.
+> Once ready, open a pull request (PR) and describe what you changed and why.
 
 > [!TIP] 
 If you’re unsure about anything, tag the Em-Body team in your PR or discussion — we’re happy to help guide you!
