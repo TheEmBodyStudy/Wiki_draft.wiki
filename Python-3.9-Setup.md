@@ -49,6 +49,9 @@ pip install sonpy
 
 *_Bulk Import_*
 pip install -r requirements.txt
+pip install scipy~=1.9.3
+
+pip install matplotlib==0.
 pip install seaborn==0.13.2 #You have to install this separately later, otherwise incompatibilities arise.
 ```
 
@@ -61,6 +64,7 @@ pip install ipykernel jupyter
 ```
 python -m ipykernel install --user --name=myenv --display-name "Python 3.9 (myenv)"
 ```
+
 > Select the new kernel in Jupyter Notebook:
 
 >> Open Jupyter Notebook.
