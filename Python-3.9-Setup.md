@@ -55,7 +55,7 @@ pip install seaborn==0.13.2 #You have to install this separately later, otherwis
 **If you want to run a Jupyter Notebook kernel within virtual environment:
 > Install the ipykernel package in the virtual environment:
 ```
-pip install ipykernel
+pip install ipykernel jupyter
 ```
 > Add the virtual environment as a Jupyter kernel:
 ```
