@@ -6,7 +6,6 @@
 
 > 🐍[Python 3.9 Setup](https://github.com/Hannah-Savage/Wiki_draft/wiki/Python-3.9-Setup)
 
-
 ---
 
 ### [**The Em-Body Study Tasks**](https://github.com/Hannah-Savage/Wiki_draft/wiki/The-Em%E2%80%90Body-Study-Tasks)
@@ -24,6 +23,8 @@
 
 >❗[Trouble Shooting](https://github.com/Hannah-Savage/Wiki_draft/wiki/%E2%9D%97-Troubleshooting)
 
+---
+🚀[**Other Data**](Getting-Started)
 ---
 
 ### [**The Em-Body Study Pre-Processing Toolkit**]()
