@@ -31,7 +31,7 @@
 
 > <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/b0aeada8-ab9a-44ff-8ee5-e43f0b88744c" /> [EGG](https://github.com/TheEmBodyStudy/Wiki_draft/wiki/Electrogastrogram-(EGG))
 
-> 🫁 [Breathing Belts]()
+> 🫁 [Breathing Belts](https://github.com/TheEmBodyStudy/Wiki_draft/wiki/Breathing-Belts)
 
 > 🔊 [Stethoscope]()
 
