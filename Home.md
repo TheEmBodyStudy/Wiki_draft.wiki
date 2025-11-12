@@ -5,13 +5,13 @@ The Em-Body Study Toolkit is a comprehensive Python package that streamlines the
 
 ## Features
 
-### 🖥️ Task Deployment
+### Task Deployment
 - [**Ready-to-Run Interoception and Physiological Reactivity Tasks**](https://github.com/Hannah-Savage/Wiki_draft/wiki/The-Em%E2%80%90Body-Study-Tasks): Deployed by PsychoPy
 - **Hardware Integration**: Seamless connection with physiological recording devices (CED equipment)
 - **Flexible Configuration**: Easy customization of experimental parameters
 - **Automated Data Management**: Standardized (BIDS compatible) file naming, saving and organization
 
-### 👩‍💻 Preprocessing Pipeline
+### Preprocessing Pipeline
 - **Automated Workflows**: Standardized preprocessing routines for each task and data-type (manual settings possible)
 - **Multi-Signal Processing**: Physiology and behavioural data
 - **Quality Control**: Detailed QC reports
