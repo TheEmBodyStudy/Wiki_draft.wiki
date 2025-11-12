@@ -19,10 +19,10 @@
 We use a pipeline written by [Edwin Dalmaijer](https://github.com/esdalmaijer). 
 
 This pipeline: 
-    1. Centres EGG signal by subtracting mean
-    2. Rejects outliers using median absolute deviation (MAD) with 5.0 threshold
-    3. Applies Butterworth bandpass filter (0.5-10 cpm frequency range)
-    4. Applies movement filter to reduce motion artifacts around 3.0 cpm
+1. Centres EGG signal by subtracting mean
+2. Rejects outliers using median absolute deviation (MAD) with 5.0 threshold
+3. Applies Butterworth bandpass filter (0.5-10 cpm frequency range)
+4. Applies movement filter to reduce motion artifacts around 3.0 cpm
 
 ### Inputs/Parameters 
 * `[TASK]_ecg_clean_plot(trimmed_unprocessed_file_name, output_yaml_path, save_dir, participant_id)`
