@@ -42,7 +42,7 @@ Where:
 ### Outputs
 * `[signals_raw_cleaned['ECG_Clean']]` vector of clean signal that gets appended to the sub-###_[TASK]_trimmed_preprocessed
 
-* `[TASK]_ECG.png` : This is a composite file of the following 
+* `sub-###_[TASK]_ECG.png` : This is a composite file of the following 
 
 > `sub-###_[TASK]_ECG_all_raw_cleaned.png`
 
