@@ -17,6 +17,7 @@ Female
 Prefer not to say 
 
 **Which categories describe you? (Ethnic group)**
+
 *Select all that apply*
 > American Indian, Alaskan Native, Aboriginal Australians, Māori  
 Asian  
@@ -184,7 +185,7 @@ Any other condition?
 No  
 
 **Do you currently have any of the following conditions?**  
-Cardiovascular condition  
+>Cardiovascular condition  
 Respiratory condition  
 Gastrointestinal condition  
 Neurological condition  
