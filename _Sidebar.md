@@ -35,4 +35,4 @@
 
 > 🔊 [Stethoscope](https://github.com/TheEmBodyStudy/Wiki_draft/wiki/Stethoscope)
 
-> 🌬️ [Spirometer]()
+> 🌬️ [Spirometer](https://github.com/TheEmBodyStudy/Wiki_draft/wiki/Spirometer)
