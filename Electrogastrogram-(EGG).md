@@ -37,7 +37,7 @@ Where:
         Directory where output plots will be saved.
     participant_id : str, optional
         Identifier for the participant, used in plot titles and filenames.
-  
+```
 
 ### Outputs
 * `[signals_raw_cleaned['EGG_Clean']]` vector of clean signal that gets appended to the sub-###_[TASK]_trimmed_preprocessed
