@@ -1,5 +1,4 @@
-## Demographics 
-*We collect the following information from all participants in the Em-Body Study*
+We collect the following information from all participants in the Em-Body Study:
 
 **'What is your age?'**
 
