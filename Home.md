@@ -16,17 +16,17 @@ The Em-Body Study Toolkit is a comprehensive Python package that streamlines the
 - **Multi-Signal Processing**: Physiology and behavioural data
 - **Quality Control**: Detailed QC reports
 - **Batch Processing**: Handle single or multiple subjects efficiently
-## 🛠️ Support
+## Support
 
 - [Issue Tracker](https://github.com/Hannah-Savage/Em_Body_toolkit/issues)
 - [Contributing Guidelines](CONTRIBUTING.md)
 - [Trouble Shooting](https://github.com/Hannah-Savage/Wiki_draft/wiki/%E2%9D%97-Trouble-Shooting) check here in case we have encountered the problem you are having. If something still does not work, please let us know! Email a summary of your error and set up to icn.embody[at]ucl.ac.uk and we will get back to you. 
 
-## 📄 License
+## License
 
 This project is licensed under [LICENSE TYPE] - see the [LICENSE](LICENSE) file for details.
 
-## 📓 Citation
+## Citation
 
 If you use Em-Body Toolkit in your research, please cite:
 ```bibtex
