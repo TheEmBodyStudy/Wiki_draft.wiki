@@ -44,15 +44,10 @@ source .venv/bin/activate
 5. Install the required packages:
 
 ```
-*_One package at a time_* 
-pip install sonpy
 
-*_Bulk Import_*
-pip install -r requirements.txt
-pip install scipy~=1.9.3
+Within your virtual environment run: 
+python installation.py
 
-pip install matplotlib==0.
-pip install seaborn==0.13.2 #You have to install this separately later, otherwise incompatibilities arise.
 ```
 
 **If you want to run a Jupyter Notebook kernel within virtual environment:
