@@ -42,13 +42,11 @@ source .venv/bin/activate
 ```
 
 5. Install the required packages:
-
+> Within your virtual environment run: 
 ```
-
-Within your virtual environment run: 
 python installation.py
-
 ```
+> This should install all required packages, and is formatted to resolve any incompatibilities. You can read requirements.txt and installation.py for more information.
 
 **If you want to run a Jupyter Notebook kernel within virtual environment:
 > Install the ipykernel package in the virtual environment:
