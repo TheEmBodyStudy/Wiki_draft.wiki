@@ -40,5 +40,8 @@ An emotion regulation paradigm where participants view 30-second blocks of negat
 
 [Read More →](link)
 
+### 😐 [**First Impressions Task](https://github.com/TheEmBodyStudy/Wiki_draft/wiki/First-Impressions)
+This task aims to evoke a naturalistic state of social anxiety, when exposed to a social evaluative threat.
+
 ***
-Want to modify something, or understand the code? You can find a diagram of the software architecture [here](https://github.com/Hannah-Savage/Wiki_draft/wiki/The-Em%E2%80%90Body-Study-Tasks:-Software-Architecture).
+Want to modify something for your own experiment, or understand the code? You can find a diagram of the software architecture [here](https://github.com/Hannah-Savage/Wiki_draft/wiki/The-Em%E2%80%90Body-Study-Tasks:-Software-Architecture).
