@@ -33,6 +33,9 @@
 
 > 🫁 [Breathing Belts](https://github.com/TheEmBodyStudy/Wiki_draft/wiki/Breathing-Belts)
 
+> ❤️ [FinoPress](https://github.com/TheEmBodyStudy/Wiki_draft/wiki/FinoPress)
+
+
 > 🔊 [Stethoscope](https://github.com/TheEmBodyStudy/Wiki_draft/wiki/Stethoscope)
 
 > 🌬️ [Spirometer](https://github.com/TheEmBodyStudy/Wiki_draft/wiki/Spirometer)
