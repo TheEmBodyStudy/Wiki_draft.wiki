@@ -18,8 +18,6 @@ Here's how you can do it:
 > Open a terminal or command prompt.
 > Navigate to the directory where you want to create the virtual environment.
 ```
-python3.9 -m venv .venv
-*_(OR)_*
 py -3.9 -m venv .venv
 ```
 
@@ -44,6 +42,7 @@ source .venv/bin/activate
 5. Install the required packages:
 > Within your virtual environment run: 
 ```
+cd [PATH TO EMBODY TOOLKIT]/
 python installation.py
 ```
 > This should install all required packages, and is formatted to resolve any incompatibilities. You can read requirements.txt and installation.py for more information.
