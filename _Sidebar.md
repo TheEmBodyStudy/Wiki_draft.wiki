@@ -13,26 +13,26 @@
 
 > <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/9475a97e-f1b6-4ad5-a982-eed8c3a405c2" /> [Affective Respiratory Task (ART)](https://github.com/Hannah-Savage/Wiki_draft/wiki/%F0%9F%AB%81-Affective-Respiratory-Task-(ART))
 
-> <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/19455752-af9a-4f2f-84ed-921aa2694e14" /> [EmoSPAM]
+> <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/19455752-af9a-4f2f-84ed-921aa2694e14" /> [EmoSPAM] (EmoSPAM)
 
 > <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/8d98266a-a1de-43fd-acc8-1f9251a257e8" /> [First Impressions](https://github.com/Hannah-Savage/Wiki_draft/wiki/FirstImpressions)
 
-> <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/65dab3bf-ba51-4d77-897f-4acdccb1b678" /> [Guided Respiration]
+> <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/65dab3bf-ba51-4d77-897f-4acdccb1b678" /> [Guided Respiration] (Guided Respiration)
 
 > <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/16de770e-486a-4f23-ab06-3f532b7cc773" /> [Heartbeat Discrimination Task with and without Breath Hold](https://github.com/Hannah-Savage/Wiki_draft/wiki/%E2%9D%A4%EF%B8%8F--Heartbeat-Discrimination-Task-with-and-without-Breath-Hold)
 
-> <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/f5de08f7-70eb-45d2-a052-fad0c70013c6" /> [Orthostatic Challenge]
+> <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/f5de08f7-70eb-45d2-a052-fad0c70013c6" /> [Orthostatic Challenge] (Orthostatic Challenge)
 
 > <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/157fab11-f292-434d-81b6-6f3a3f625cca" /> [Respiratory Resistance Sensitivity Task (RRST)](https://github.com/embodied-computation-group/RespiroceptionMethodsPaper)
 
-> <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/58b83ca7-7841-4ed3-9e9f-d09836db2317" /> [Resting]
+> <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/58b83ca7-7841-4ed3-9e9f-d09836db2317" /> [Resting](Resting State)
 
 > <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/8554732a-329e-46f6-8b3c-be4e55cf00e9" /> [Rumble Recognition](https://github.com/Hannah-Savage/Wiki_draft/wiki/%F0%9F%94%8A-Rumble-Recognition)
  
-> <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/c9bcaff2-cda4-4d07-af20-234305094efe" /> [Sprint]
+> <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/c9bcaff2-cda4-4d07-af20-234305094efe" /> [Sprint](Sprint)
 
 
-> <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/6eebb0df-694d-435e-9f1a-8c65d02fd88e" /> [Valsalva Maneuver]
+> <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/6eebb0df-694d-435e-9f1a-8c65d02fd88e" /> [Valsalva Maneuver](Valsalva Maneuver)
 
 > <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/78e22a8f-7246-4621-9fb3-7fc017c8567e" /> [Video (Emotion) Task](link)
 > <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/b37940e1-623e-4560-906a-90545396b4d0" /> [VST]
