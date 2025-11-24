@@ -31,12 +31,11 @@
  
 > <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/c9bcaff2-cda4-4d07-af20-234305094efe" /> [Sprint](Sprint)
 
-
 > <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/6eebb0df-694d-435e-9f1a-8c65d02fd88e" /> [Valsalva Maneuver](Valsalva Maneuver)
 
 > <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/78e22a8f-7246-4621-9fb3-7fc017c8567e" /> [Video (Emotion) Task](link)
-> <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/b37940e1-623e-4560-906a-90545396b4d0" /> [VST]
 
+> <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/b37940e1-623e-4560-906a-90545396b4d0" /> [VST]
 
 >❗[Trouble Shooting](https://github.com/Hannah-Savage/Wiki_draft/wiki/%E2%9D%97-Troubleshooting)
 
