@@ -1,5 +1,19 @@
 INFO HERE
 
+**High-level log** (directory-level):
+- Pipeline progress markers
+- Version checks
+- Participant list
+- Overall start/completion
+- Location: `derivatives/preprocessing_log_{timestamp}.log`
+
+**Subject-level logs** (one per participant):
+- All task and channel processing events
+- Spike extraction details
+- Data updates
+- HTML generation status
+- Location: `derivatives/{participant_id}/preprocessing_log_{participant_id}_{timestamp}.log`
+
 
 
 ```
