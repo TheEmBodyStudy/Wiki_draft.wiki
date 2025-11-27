@@ -39,4 +39,4 @@ The following software architecture maps might help you to locate the source of 
 <img width="948" height="1332" alt="image" src="https://github.com/user-attachments/assets/c6004ef0-d8c4-49a9-8325-a572b6b53e9d" />
 
 ### Preprocess Data:
-<img width="917" height="1751" alt="image" src="https://github.com/user-attachments/assets/9118d237-43cc-442c-8a12-ddf90d2edf70" />
+<img width="917" height="1751" alt="image" src="https://github.com/user-attachments/assets/9dc96b8a-b64c-4f77-bd5b-ce4e57531493" />
