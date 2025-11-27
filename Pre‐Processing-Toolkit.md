@@ -1,9 +1,9 @@
-## Running Preprocessing
-You can select which tasks, and which data types (channels) you would like to preprocess using the main Preprocessing menu: 
-<img width="800" height="420" alt="image" src="https://github.com/user-attachments/assets/ca4cf1e1-a265-449b-ba7b-a75937629079" />
-
 ## Behind the scenes
-For each task - channel combination, there is a function/s that are called
+For each task - channel combination that you select to run, there is a function file with a function/s that are called to process the data.
+
+<img width="993" height="1751" alt="image" src="https://github.com/user-attachments/assets/b4932792-58a3-45ce-a62f-43d36acdd8c2" />
+
+
 
 ## QC Report
 Each time you run the preprocessing pipeline, you will generate a PDF that details: 
