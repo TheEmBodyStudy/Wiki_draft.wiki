@@ -3,8 +3,7 @@ Simply click on the task and data types (channels) you would like to preprocess!
 
 For each task - channel combination that you select to run, there is a function file with a function/s that are called to process the data.
 
-<img width="917" height="1751" alt="image" src="https://github.com/user-attachments/assets/40c16c94-f74f-45d4-80cc-8eaa4ecee1b7" />
-
+<img width="917" height="1751" alt="image" src="https://github.com/user-attachments/assets/975c7810-cacc-4bb7-b36f-f6fd23c2e7c8" />
 
 ## QC Report
 Each time you run the preprocessing pipeline, you will generate a PDF that details: 
