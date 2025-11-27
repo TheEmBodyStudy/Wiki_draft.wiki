@@ -31,3 +31,13 @@ print(devices)
 ## 🧍 [Active Stand](https://github.com/Hannah-Savage/Wiki_draft/wiki/%F0%9F%A7%8D-Active-Stand)
 ***
 ## 🎥 [Emotion Task](https://github.com/Hannah-Savage/Wiki_draft/wiki/link)
+
+## SOFTWARE ARCHITECTURE:
+The following software architecture maps might help you to locate the source of your problem:
+
+### Run tasks:
+<img width="948" height="1332" alt="image" src="https://github.com/user-attachments/assets/c6004ef0-d8c4-49a9-8325-a572b6b53e9d" />
+
+### Preprocess Data:
+<img width="993" height="1751" alt="image" src="https://github.com/user-attachments/assets/0bb9400e-3088-4878-a652-39a40a922144" />
+
