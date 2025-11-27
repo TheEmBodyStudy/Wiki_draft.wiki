@@ -1,4 +1,4 @@
-## Behind the scenes
+How it works: 
 For each task - channel combination that you select to run, there is a function file with a function/s that are called to process the data.
 
 <img width="993" height="1751" alt="image" src="https://github.com/user-attachments/assets/b4932792-58a3-45ce-a62f-43d36acdd8c2" />
