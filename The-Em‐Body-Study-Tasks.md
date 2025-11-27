@@ -99,4 +99,6 @@ This task aims to evoke a naturalistic state of social anxiety, when exposed to 
 [Read More →](https://github.com/TheEmBodyStudy/Wiki_draft/wiki/First-Impressions)
 
 ***
-Want to modify something for your own experiment, or understand the code? You can find a diagram of the software architecture [here](https://github.com/Hannah-Savage/Wiki_draft/wiki/The-Em%E2%80%90Body-Study-Tasks:-Software-Architecture).
+### How it works:
+
+<img width="948" height="1332" alt="image" src="https://github.com/user-attachments/assets/ae891f79-c48d-4772-b5b4-d90deafc2026" />
