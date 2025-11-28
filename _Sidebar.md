@@ -13,7 +13,7 @@
 
 > <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/9475a97e-f1b6-4ad5-a982-eed8c3a405c2" /> [Affective Respiratory Task (ART)](https://github.com/Hannah-Savage/Wiki_draft/wiki/%F0%9F%AB%81-Affective-Respiratory-Task-(ART))
 
-> <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/19455752-af9a-4f2f-84ed-921aa2694e14" /> [EmoSPAM] (EmoSPAM)
+> <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/19455752-af9a-4f2f-84ed-921aa2694e14" /> [EmoSPAM](https://github.com/TheEmBodyStudy/Wiki_draft/wiki/EmoSPAM)
 
 > <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/8d98266a-a1de-43fd-acc8-1f9251a257e8" /> [First Impressions](https://github.com/Hannah-Savage/Wiki_draft/wiki/FirstImpressions)
 
