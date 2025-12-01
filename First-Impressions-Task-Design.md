@@ -12,5 +12,8 @@ At 40 second intervals during the 2-minute period, participants are asked to rat
 
 At the end of each part of the experiment (training rating, training rated, task being rated), participants report how they were feeling on an affect grid (levels of valence, arousal, intensity), and at the tasks conclusion provide a free text response about any thoughts they had while being rated. 
 
+<img width="2302" height="300" alt="image" src="https://github.com/user-attachments/assets/b89f9984-73f3-4712-b5a8-f3eca3e4e72b" />
+
+
 ### Deception
 In reality, there is no other participant, the participant is not being filmed, and the camera is never turned on.
