@@ -2,7 +2,7 @@ The Emotion Spatial Arrangement Method (Emo-SpAM) requires participants to posit
 1. More similar emotions closer together
 2. More dissimilar emotions further apart
 
-This produces maps such as the one below, from which the inter-word distance can be quantified using Euclidean distance (either scaled or not-scaled to maximal distance) between word pairs, sorted and clustered if desired. This task has been implemented as a measure of emotional granularity.
+This produces maps such as the ones below, from which the inter-word distance can be quantified using Euclidean distance (either scaled or not-scaled to maximal distance) between word pairs, sorted and clustered if desired. This task has been implemented as a measure of emotional granularity.
 
 <img width="1062" height="450" alt="image" src="https://github.com/user-attachments/assets/e88d2c85-1e98-4d9c-9c24-ba201c4763cc" />
 
