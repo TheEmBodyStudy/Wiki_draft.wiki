@@ -1,8 +1,6 @@
-The Emotion Spatial Arrangement Method (Emo-SpAM) requires participants to position 31 emotion words as follows - 
- 
-to sort: 
+The Emotion Spatial Arrangement Method (Emo-SpAM) requires participants to position 31 emotion words around the computer screen, placing them at distances from one another that are proportional to subjective similarity. In other words, to sort: 
 1. More similar emotions closer together
-2. More dissimilar emotions further apart.
+2. More dissimilar emotions further apart
 
 This produces maps such as the one below, from which the inter-word distance can be quantified using Euclidean distance (either scaled or not-scaled to maximal distance) between word pairs, sorted and clustered if desired. This task has been implemented as a measure of emotional granularity.
 
