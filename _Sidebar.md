@@ -15,7 +15,7 @@
 
 > <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/19455752-af9a-4f2f-84ed-921aa2694e14" /> [EmoSPAM](https://github.com/TheEmBodyStudy/Wiki_draft/wiki/EmoSpAM)
 
-> <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/8d98266a-a1de-43fd-acc8-1f9251a257e8" /> [First Impressions](https://github.com/Hannah-Savage/Wiki_draft/wiki/FirstImpressions)
+> <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/8d98266a-a1de-43fd-acc8-1f9251a257e8" /> [First Impressions](https://github.com/TheEmBodyStudy/Wiki_draft/wiki/First-Impressions)
 
 > <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/65dab3bf-ba51-4d77-897f-4acdccb1b678" /> [Guided Respiration] (Guided Respiration)
 
