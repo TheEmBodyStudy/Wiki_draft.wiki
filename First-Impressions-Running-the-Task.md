@@ -10,6 +10,7 @@ This task explores the quick judgements we make about others when we first meet 
 First, we will train you how to:
 -	Make judgements: in which you answer questions about the other participant
 -	Be judged: in which you respond while the other participant forms their impressions
+
 Once training is completed, the computer will determine your role, and we will proceed with the task. 
 
 > Press ENTER go to next instruction page.
