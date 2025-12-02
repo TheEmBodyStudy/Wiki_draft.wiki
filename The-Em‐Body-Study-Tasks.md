@@ -88,7 +88,7 @@ EMOSPAM description
 ### <img width="600" height="50" alt="image" src="https://github.com/user-attachments/assets/1ddfa7e9-849a-4fd0-a314-e7e252de0a97" />
 An emotion regulation paradigm where participants view 30-second blocks of negative or neutral videos under 3 different instruction conditions; watch, immerse or distance while physiological responses are monitored.
 
-[Read More →](link)
+[Read More →](https://github.com/TheEmBodyStudy/Wiki_draft/wiki/Video-Task)
 
 ###  
 
