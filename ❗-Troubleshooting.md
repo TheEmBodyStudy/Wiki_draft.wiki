@@ -35,6 +35,9 @@ print(devices)
 
 *_Solution:_* Check that the full set of videos have been downloaded and placed into a folder: `.\tasks_helpers\videos\...`. The file names should match names specified from line 211 in `emotion_task.py`. 
 
+<img width="377" height="436" alt="image" src="https://github.com/user-attachments/assets/7da9343d-a119-486e-a20e-62ee1e21532d" />
+
+
 ## SOFTWARE ARCHITECTURE:
 The following software architecture maps might help you to locate the source of your problem:
 
