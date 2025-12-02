@@ -45,7 +45,7 @@
 
 ### [**The Em-Body Study Pre-Processing Pipeline**](https://github.com/TheEmBodyStudy/Wiki_draft/wiki/Pre%E2%80%90Processing-Toolkit)
 
-<img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/ff5a7c66-4385-43c0-abc1-20e40db8bab2" /> [Behaviour]
+<img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/ff5a7c66-4385-43c0-abc1-20e40db8bab2" /> [Behaviour](https://github.com/TheEmBodyStudy/Wiki_draft/wiki/Preprocessing:-Behaviour)
 
 <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/34421d23-7d29-45ae-a0ac-2ba2272f49e7" /> [ECG](https://github.com/Hannah-Savage/Wiki_draft/wiki/Electrocardiogram-(ECG))
 
