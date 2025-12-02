@@ -5,7 +5,7 @@ We use the [Thinklabs One electronic stethoscope](https://www.thinklabs.com/stet
 * A 3.5mm Male-to-Male Audio Cable
 
 ### 🥛 Drinks
-* 200ml [Sparkling water](https://www.buxtonwater.co.uk/bottled-water/sparkling)
+* 400ml [Sparkling water](https://www.buxtonwater.co.uk/bottled-water/sparkling)
 
 * _200ml [High protein meal replacement shake (Black Edition Unflavoured Unsweetened Huel)](https://uk.huel.com/products/huel-black-edition?variantId=2515003d-8d12-4d63-9de7-75c5da524487) used in previous iterations of this task_
 
