@@ -37,7 +37,7 @@
 
 <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/b37940e1-623e-4560-906a-90545396b4d0" /> [VST]
 
->❗[Trouble Shooting](https://github.com/Hannah-Savage/Wiki_draft/wiki/%E2%9D%97-Troubleshooting)
+❗[Trouble Shooting](https://github.com/Hannah-Savage/Wiki_draft/wiki/%E2%9D%97-Troubleshooting)
 
 🗒️[Other Data](https://github.com/TheEmBodyStudy/Wiki_draft/wiki/Other-Data)
 ---
