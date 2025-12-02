@@ -28,6 +28,7 @@ It is very important that you stay as still as possible during the task, especia
 > *_Press ENTER to start the task._* 
 
 > *_After the eight beeps have played, ask the participant for their response_* 
+
 Do you think the beeps were in-sync or out-of-sync with your heartbeat? 
 > *_Click on the button._*
 
