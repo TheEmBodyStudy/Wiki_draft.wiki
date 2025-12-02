@@ -8,7 +8,7 @@ Participants are prompted to watch, to self-distance from, or self-immerse in, t
 
 ℹ️  [Additional Information]()
 
-We have a page with ❗️[troubleshooting]() solutions for issues we encountered. 
+We have a page with ❗️[troubleshooting](https://github.com/TheEmBodyStudy/Wiki_draft/wiki/%E2%9D%97-Troubleshooting#-emotion-task) solutions for issues we encountered. 
 
 ***
 If you use this task please consider citing the following publication*:
