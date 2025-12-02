@@ -31,6 +31,9 @@ print(devices)
 ## 🧍 [Active Stand](https://github.com/Hannah-Savage/Wiki_draft/wiki/%F0%9F%A7%8D-Active-Stand)
 ***
 ## 🎥 [Emotion Task](https://github.com/Hannah-Savage/Wiki_draft/wiki/link)
+❗ **Videos do not play**
+
+*_Solution:_* Check that the full set of videos have been downloaded and placed into a folder: `.\tasks_helpers\videos\...`. The file names should match names specified from line 211 in `emotion_task.py`. 
 
 ## SOFTWARE ARCHITECTURE:
 The following software architecture maps might help you to locate the source of your problem:
