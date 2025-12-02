@@ -3,6 +3,8 @@ Simply click on the task and data types (channels) you would like to preprocess!
 
 For each task - channel combination that you select to run, there is a function file with a function/s that are called to process the data.
 
+Click on the data type (channel) in the right-hand menu bar for more information.
+
 <img width="917" height="1751" alt="image" src="https://github.com/user-attachments/assets/975c7810-cacc-4bb7-b36f-f6fd23c2e7c8" />
 
 ## QC Report
