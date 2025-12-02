@@ -60,4 +60,6 @@
 
 > <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/e0cb2d00-b20d-40d5-a81b-eeea36ed8431" /> [Spirometer](https://github.com/TheEmBodyStudy/Wiki_draft/wiki/Spirometer)
 
+### [**The Em-Body Study Copy Data GUI**](https://github.com/TheEmBodyStudy/Wiki_draft/wiki/CopyDataGUI)
+
 
