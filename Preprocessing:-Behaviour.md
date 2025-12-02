@@ -113,7 +113,7 @@ Processes behavioural data to visualise participants' **subjective ratings** for
 ---
 
 
-### <img width="40" height="40" alt="image" src="https://github.com/user-attachments/assets/0c482926-0f09-44dd-91cc-cd9801f6e5d0" />` emotion_beh.py`
+### <img width="40" height="40" alt="image" src="https://github.com/user-attachments/assets/0c482926-0f09-44dd-91cc-cd9801f6e5d0" /> `emotion_beh.py`
 
 1. `emotion_plot_grid()`
 
