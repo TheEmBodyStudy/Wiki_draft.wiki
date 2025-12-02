@@ -54,13 +54,6 @@ BREATHING SPRING TASK DESCRIPTION
 
 [Read More →](link)
 
-
-### <img width="600" height="50" alt="image" src="https://github.com/user-attachments/assets/26372171-1c3e-497c-9c6c-9abb9f16a84c" />
-
-VALSALVA MANEUVER DESCRIPTION 
-
-[Read More →](link)
-
 <img width="600" height="50" alt="image" src="https://github.com/user-attachments/assets/e7accfd1-4c87-42bc-8c99-bca324103cf4" />
 
 VISUAL SEARCH TASK DESCRIPTION
@@ -97,6 +90,13 @@ An emotion regulation paradigm where participants view 30-second blocks of negat
 This task aims to evoke a naturalistic state of social anxiety, when exposed to a social evaluative threat.
 
 [Read More →](https://github.com/TheEmBodyStudy/Wiki_draft/wiki/First-Impressions)
+
+
+### <img width="600" height="50" alt="image" src="https://github.com/user-attachments/assets/26372171-1c3e-497c-9c6c-9abb9f16a84c" />
+
+VALSALVA MANEUVER DESCRIPTION 
+
+[Read More →](link)
 
 ***
 ### How it works:
