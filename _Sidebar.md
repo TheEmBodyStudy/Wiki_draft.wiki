@@ -33,7 +33,7 @@
 
 > <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/6eebb0df-694d-435e-9f1a-8c65d02fd88e" /> [Valsalva Maneuver](Valsalva Maneuver)
 
-> <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/78e22a8f-7246-4621-9fb3-7fc017c8567e" /> [Video (Emotion) Task](link)
+> <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/78e22a8f-7246-4621-9fb3-7fc017c8567e" /> [Video (Emotion) Task](https://github.com/TheEmBodyStudy/Wiki_draft/wiki/Video-Task)
 
 > <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/b37940e1-623e-4560-906a-90545396b4d0" /> [VST]
 
