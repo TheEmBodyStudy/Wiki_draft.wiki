@@ -4,6 +4,8 @@
 
 > 🎥 [Emotion Task](link)
 
+> 👩 [First Impressions](https://github.com/TheEmBodyStudy/Wiki_draft/wiki/First-Impressions)
+
 ***
 
 ## 🛠️ Preprocessing Pipeline
