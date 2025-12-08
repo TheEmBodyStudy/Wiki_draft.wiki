@@ -26,7 +26,7 @@ The Em-Body Study Toolkit is a comprehensive Python package that streamlines the
 
 ## License
 
-This project is licensed under [LICENSE TYPE] - see the [LICENSE](LICENSE) file for details.
+This project is licensed under GNU v3.0 - see the [LICENSE](LICENSE) file for details.
 
 ## Citation
 
