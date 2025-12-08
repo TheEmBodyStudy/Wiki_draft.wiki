@@ -3,10 +3,7 @@ This task requires a specific set up in Spike - the code that plays the tones re
 
 ***
 # Running the task 
-1. Launch `embody_start.py` in PsychoPy
-2. Enter participant details
-3. Select save directory
-4. Choose Heartbeat Discrimination Task with and without Breath Hold from menu
+Choose Heartbeat Discrimination Task with and without Breath Hold from menu.
 
 Read the instructions on the screen. Make sure you have control of the keyboard, and are clicking through yourself (i.e. do not let the participant press enter).
 
