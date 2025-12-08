@@ -25,8 +25,25 @@ print(devices)
 ## ❤️ [Heartbeat Discrimination Task with and without Breath Hold](https://github.com/Hannah-Savage/Wiki_draft/wiki/%E2%9D%A4%EF%B8%8F--Heartbeat-Discrimination-Task-with-and-without-Breath-Hold)
 ***
 ## 🫁 [Respiratory Resistance Sensitivity Task (RRST)](https://github.com/embodied-computation-group/RespiroceptionMethodsPaper)
+❗ Serial port initialization failed
+
+This means the computer cannot communicate with the respiration device.
+
+*_Solution 1:_*  Check that the device is powered ON. 
+
+*_Solution 2:_* Check the USB between the computer and the device is plugged in. 
+ 
 ***
 ## 🫁 [Affective Respiratory Task (ART)](https://github.com/Hannah-Savage/Wiki_draft/wiki/%F0%9F%AB%81-Affective-Respiratory-Task-(ART))
+❗ Serial port initialization failed
+
+This means the computer cannot communicate with the respiration device.
+
+*_Solution 1:_*  Check that the device is powered ON. 
+
+*_Solution 2:_* Check the USB between the computer and the device is plugged in. 
+ 
+
 ***
 ## 🧍 [Active Stand](https://github.com/Hannah-Savage/Wiki_draft/wiki/%F0%9F%A7%8D-Active-Stand)
 ***
