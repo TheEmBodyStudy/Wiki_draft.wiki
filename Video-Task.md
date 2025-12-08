@@ -4,7 +4,7 @@ Participants are prompted to watch, to self-distance from, or self-immerse in, t
 
 💻 [Equipment and Installation]()
 
-▶️[Running the task]()
+▶️[Running the task](https://github.com/TheEmBodyStudy/Wiki_draft/wiki/Video-Task:-Running-the-task)
 
 ℹ️  [Additional Information]()
 
