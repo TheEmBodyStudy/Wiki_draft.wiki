@@ -1,6 +1,6 @@
 Participants are prompted to watch, to self-distance from, or self-immerse in, the emotional content of negative or neutral videos, presented in twelve 30-second blocks. They rate their emotional experience (valence-arousal-intensity ratings and free emotion labels), alongside concurrent physiological recordings.
 
-🔢 [Task structure]()
+🔢 [Task structure](https://github.com/TheEmBodyStudy/Wiki_draft/wiki/Video-Task:-Task-Structure)
 
 💻 [Equipment and Installation]()
 
