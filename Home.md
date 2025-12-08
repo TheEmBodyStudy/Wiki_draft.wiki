@@ -22,7 +22,7 @@ The Em-Body Study Toolkit is a comprehensive Python package that streamlines the
 - [Data Copy GUI](https://github.com/TheEmBodyStudy/Wiki_draft/wiki/Data-Copy-GUI)
 - [Issue Tracker](https://github.com/Hannah-Savage/Em_Body_toolkit/issues)
 - [Contributing Guidelines](CONTRIBUTING.md)
-- [Trouble Shooting](https://github.com/TheEmBodyStudy/Wiki_draft/wiki/%E2%9D%97-Troubleshooting) check here in case we have encountered the problem you are having. If something still does not work, please let us know! Email a summary of your error and set up to icn.embody[at]ucl.ac.uk and we will get back to you. 
+- Trouble Shooting: Check here if you have [issues with running a task](https://github.com/TheEmBodyStudy/Wiki_draft/wiki/%E2%9D%97-Troubleshooting) or [with preprocessing](https://github.com/TheEmBodyStudy/Wiki_draft/wiki/%E2%9D%97-Troubleshooting-(PrePro)) in case we have encountered the problem you are having. If something still does not work, please let us know! Email a summary of your error and set up to icn.embody[at]ucl.ac.uk and we will get back to you. 
 
 ## License
 
