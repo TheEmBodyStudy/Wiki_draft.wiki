@@ -34,7 +34,7 @@ And how confident are you from 0 to 100?
 
 ***
 # Output
-The task generates a structured TSV file (`sub-###__hdt_breath_hold.tsv`) containing:
+The task generates a structured TSV file (`sub-###_hdt_breath_hold.tsv`) containing:
 - Participant ID
 - Date (YYYY-MM-DD)
 - Time (HH:MM:SS)
