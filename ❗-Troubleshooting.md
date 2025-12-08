@@ -37,7 +37,20 @@ print(devices)
 
 <img width="377" height="436" alt="image" src="https://github.com/user-attachments/assets/7da9343d-a119-486e-a20e-62ee1e21532d" />
 
+***
+## 👩 [First Impressions](https://github.com/TheEmBodyStudy/Wiki_draft/wiki/First-Impressions)
+❗ **Video does not play**
+*_Solution:_* Check that the videos has been downloaded and placed into the folder: `.\tasks_helpers\...`. The file names should match names specified from line 170 in `social_evaluation_task.py`. 
 
+*_Solution:_* You may be using the wrong version of PsychoPy which does not cooperate with MovieStim3. Check that you have pip installed Pyschopy~=2023.1.3
+
+***
+## [Psychophysiology Files](https://github.com/TheEmBodyStudy/Wiki_draft/wiki/First-Impressions)
+❗ **Extraction is empty**
+*_Solution:_* This is most likely due to the numpy version you have installed being incompatible with the sonpy package used to read the Spike (CED) files. Uninstall your numpy and reinstall version numpy~=1.23.5.
+
+
+***
 ## SOFTWARE ARCHITECTURE:
 The following software architecture maps might help you to locate the source of your problem:
 
