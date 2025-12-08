@@ -44,11 +44,6 @@ print(devices)
 
 *_Solution:_* You may be using the wrong version of PsychoPy which does not cooperate with MovieStim3. Check that you have pip installed Pyschopy~=2023.1.3
 
-***
-## [Psychophysiology Files](https://github.com/TheEmBodyStudy/Wiki_draft/wiki/First-Impressions)
-❗ **Extraction is empty**
-*_Solution:_* This is most likely due to the numpy version you have installed being incompatible with the sonpy package used to read the Spike (CED) files. Uninstall your numpy and reinstall version numpy~=1.23.5.
-
 
 ***
 ## SOFTWARE ARCHITECTURE:
@@ -56,6 +51,3 @@ The following software architecture maps might help you to locate the source of 
 
 ### Run tasks:
 <img width="948" height="1332" alt="image" src="https://github.com/user-attachments/assets/c6004ef0-d8c4-49a9-8325-a572b6b53e9d" />
-
-### Preprocess Data:
-<img width="917" height="1751" alt="image" src="https://github.com/user-attachments/assets/9dc96b8a-b64c-4f77-bd5b-ce4e57531493" />
