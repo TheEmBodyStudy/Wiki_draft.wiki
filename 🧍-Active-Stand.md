@@ -7,7 +7,7 @@ The Active Stand task is a diagnostic procedure designed to assess orthostatic i
 ℹ️ [Additional Information](link)
 
 
-We have a page with ❗️[trouble shooting](https://github.com/Hannah-Savage/RumbleRecognition/wiki/Trouble-Shooting)❗️ solutions for issues we encountered.
+We have a page with ❗️[trouble shooting](https://github.com/TheEmBodyStudy/Wiki_draft/wiki/%E2%9D%97-Troubleshooting#-active-stand)❗️ solutions for issues we encountered.
 
 
 ## Related Documentation
