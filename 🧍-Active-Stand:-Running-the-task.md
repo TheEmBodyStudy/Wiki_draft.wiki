@@ -1,10 +1,9 @@
 # Running the task: 
-1. Launch `embody_start.py` in PsychoPy
-2. Enter participant details
-3. Select save directory
-4. Choose Active Stand Test from menu
+Choose Active Stand Test from menu.
 
 Read the instructions on the screen. Make sure you have control of the keyboard, and are clicking through yourself (i.e. do not let the participant press enter).
+
+
 ### Instructions: 
 > In this task, we will ask you to lie down for 2 minutes, and then quickly stand up, and stand still for 3 minutes, without leaning against anything. Once we start, please stay as still and as quiet as possible. After the first 2 minutes, you will hear a 'beep', which means that you have 10 seconds to stand up as quickly as possible. We are interested in how different people feel during this task, so if you feel any symptoms, for example if you feel dizzy or lightheaded at any time, please let me know so I can make a note of this. As we need you to be as quiet as possible, please tell me with the fewest words possible. If you feel like you cannot continue the task because you feel unwell, please do sit down on the bed behind you. Please try to not fall asleep! Do you have any questions?
 
