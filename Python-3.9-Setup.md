@@ -68,3 +68,8 @@ python -m ipykernel install --user --name=myenv --display-name "Python 3.9 (myen
 >> Choose Python 3.9 (.venv) 
 
 > Now, your Jupyter Notebook will use Python 3.9 for this instance. You can verify the Python version by running the following code in a notebook cell:
+
+
+# Instructions to link python and MATLAB: MATLAB engine.
+
+In order to run the respiration tasks that are coded in MATLAB, you will need to install the matlab engine. Instructions to do this can be found [here](https://uk.mathworks.com/help/matlab/matlab_external/install-the-matlab-engine-for-python.html).
