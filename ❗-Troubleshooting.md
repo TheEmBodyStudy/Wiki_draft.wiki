@@ -23,6 +23,22 @@ print(devices)
 
 ***
 ## ❤️ [Heartbeat Discrimination Task with and without Breath Hold](https://github.com/Hannah-Savage/Wiki_draft/wiki/%E2%9D%A4%EF%B8%8F--Heartbeat-Discrimination-Task-with-and-without-Breath-Hold)
+❗ The beeps aren't playing
+
+*_Solution 1:_* You did not start collecting data using the Cardiac_tones_0104 script. 
+To run this task, you must load a configuration file, but then *run a script* to start data collection. Step-by-step instructions:
+1.	On the Spike laptop, load the configuration file
+2.	Run task code (“Cardiac_tones_0104”)
+3.	Click “Ok” when the messages pop up
+4.	Press “Sample Start” 
+5.	Check the ECG trace
+6.	On the bottom trace (labelled “ECG”), right click, then hover over “channel 1”, then click “optimize Y range”
+7.	Move the horizontal bar as needed such that just the peaks are crossing the line. You should see a black | in the markers channel.
+
+*_Solution 2:_* The 1401 is not connected to speakers. 
+In this task the CED equipment produces the tones. Therefore you need to have a BNC to audio adaptor that goes from the output port of your 1401, and is connected to speakers (we use desktop speakers). Make sure that this is connected correctly. 
+
+
 ***
 ## 🫁 [Respiratory Resistance Sensitivity Task (RRST)](https://github.com/embodied-computation-group/RespiroceptionMethodsPaper)
 ❗ Serial port initialization failed
