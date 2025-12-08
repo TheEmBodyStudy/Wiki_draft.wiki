@@ -11,9 +11,10 @@ We use equipment from [CED](https://ced.co.uk/).
 
 ***
 
-# Installation:
+# Installation
 
 ### 🖥️ Task Code: 
-To run this task you will need to install [PsychoPy](https://www.psychopy.org/download.html) (we ran version 2023.1.3), and [download and install The Em-Body Toolkit](LINK)
- 
+Task code is within: 
+`hdt_breath_hold_task.py`
+`hdt_breath_hold_functions.py`
 
