@@ -1,5 +1,6 @@
 ## [Spike Extraction and Trimming](https://github.com/TheEmBodyStudy/Wiki_draft/wiki/Spike-Extraction-and-Trimming)
 ❗ **Extraction is empty**
+
 *_Solution:_* This is most likely due to the numpy version you have installed being incompatible with the sonpy package used to read the Spike (CED) files. Uninstall your numpy and reinstall version numpy~=1.23.5.
 
 ***
