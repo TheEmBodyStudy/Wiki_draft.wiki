@@ -23,6 +23,8 @@ At the conclusion of the task participants responded to four statements/question
 
 ## Trial Structure
 
+<img width="1285" height="758" alt="image" src="https://github.com/user-attachments/assets/e25a61f1-b2ba-4132-93fc-6e8eaf070f28" />
+
 
 ***
 [Return to ART](https://github.com/TheEmBodyStudy/Wiki_draft/wiki/%F0%9F%AB%81-Affective-Respiratory-Task-(ART))
