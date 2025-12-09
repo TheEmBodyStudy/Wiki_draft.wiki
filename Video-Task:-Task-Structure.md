@@ -13,3 +13,6 @@ At the start of each block, participants saw a 2-second Relax screen, followed b
 After each block, participants reported their emotional response using an affect grid (valence × arousal), adjusted dot size for intensity (0–100 scales), and provided up to five descriptive words. They also rated how well they followed the instructed strategy.
 
 A minimum 15-second interval was maintained between blocks; if ratings were completed early, the Relax screen was extended.
+
+***
+[Return to Video Task](https://github.com/TheEmBodyStudy/Wiki_draft/wiki/Video-Task)
