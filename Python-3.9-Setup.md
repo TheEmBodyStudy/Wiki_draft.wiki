@@ -84,7 +84,6 @@ Step 2: Use your venv Python explicitly
     * Running this as admin allows Python to build and copy the engine package successfully.
 
 Step 3: Verify installation
-
     * After the install finishes:
     * C:\Users\Researcher\Desktop\Hannah_test\Em_Body_toolkit\.venv\Scripts\python.exe
     * Then in Python:
