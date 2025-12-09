@@ -7,7 +7,7 @@ A systematic assessment of emotion-breathing interactions, measuring affective s
 
 [Read More →](https://github.com/Hannah-Savage/Wiki_draft/wiki/%F0%9F%AB%81-Affective-Respiratory-Task-(ART))
 
-### <img width="347" height="428" alt="image" src="https://github.com/user-attachments/assets/5506e38c-adf0-4c71-934d-b06f29df7899" />
+### <img width="600" height="50" alt="image" src="https://github.com/user-attachments/assets/dc5fdd93-a98d-408c-8fd5-0dd23ee40b97" />
 
 GUIDED RESPIRATION DESCRIPTION
 
@@ -100,5 +100,4 @@ VALSALVA MANEUVER DESCRIPTION
 
 ***
 ### How it works:
-
-<img width="948" height="1332" alt="image" src="https://github.com/user-attachments/assets/ae891f79-c48d-4772-b5b4-d90deafc2026" />
+<img width="955" height="1592" alt="image" src="https://github.com/user-attachments/assets/ff4d9e08-3c10-4909-bc27-b872924d3a08" />
