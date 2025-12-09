@@ -32,3 +32,5 @@ Set your stethoscopes settings to the following:
 
 To connect the device to the computer, follow [these](https://support.thinklabs.com/support/solutions/articles/48001186200-how-do-i-connect-the-one-via-usb-to-a-computer-) instructions. Briefly, you will need a USB Audio Device with separate Mic and Headphone jacks and a 3.5mm Male-to-Male Audio Cable. The guide includes instructions to listen to the device (using the audio splitter cable) with headphones but that is not required for the task. Within Control Panel (Windows: Control Panel\Hardware and Sound\Manage Audio Devices) you need to ensure that Audio Gain Control (AGC) is switched OFF for the stethoscope device. 
 
+***
+[Return to Rumble Recognition](https://github.com/TheEmBodyStudy/Wiki_draft/wiki/%F0%9F%94%8A-Rumble-Recognition)
