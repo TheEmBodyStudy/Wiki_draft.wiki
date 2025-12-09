@@ -42,3 +42,8 @@ At the end of the practice, you will be randomly assigned your role, rated or ra
 > Say that the other person is finishing the practice, and we are just waiting for them to be rated. 
 
 So, you are going to be the person being rated. As a reminder: the other person will be viewing the live stream of you on their screen and making ratings. Please sit still and look directly at the cross on the screen. When you see a question on the screen, please answer quickly using the sliding scale. We will also keep a recording of the livestreamed video. The task will begin as soon as the countdown finishes. 
+
+
+
+***
+[Return to First Impressions](https://github.com/TheEmBodyStudy/Wiki_draft/wiki/First-Impressions)
