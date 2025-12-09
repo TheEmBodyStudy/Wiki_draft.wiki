@@ -39,6 +39,59 @@ Great - Do you have any questions before we start?
 
 That's no problem. We can just skip this! 
 
+***
+# Output
+The task generates a structured TSV file (`sub-###_hdt_breath_hold.tsv`) containing:
+- Participant ID
+- Experiment Version
+- Negative Video Set Order
+- Task (Training/ WATCH/ IMMERSE/ DISTANCE)
+- Condition (Training_Negative, Training_Neutral, Neutral, Negative)
+- Valence
+- Arousal
+- Intensity	
+- Engagement
+- Labels
+- Video Files
+
+It will be saved in the `beh` directory:
+```
+Raw_data/
+  └── sub-###/
+      └── ses-##/
+          ├── beh/
+          │   └── sub-###_emotion.tsv
+          ├── physio/
+          └── logs/
+```
+
+The file should look like this: 
+
+```
+Participant ID	###
+Experiment Version	B
+Negative Video Set Order	A
+Task	Condition	Valence	Arousal	Intensity	Engagement	Labels	Video_files
+Training	Training_Negative	0.0	99.0	100	81	['shocked', 'worried']	['OpenLAV_final/VID_709.mp4']
+Training	Training_Neutral_1	50.0	16.0	50	50	['peaceful']	['DEVO_final/102.5.mp4']
+Training	Training_Neutral_2	50.0	30.0	66	0	['calm']	['OpenLAV_final/VID_1017.mp4']
+WATCH	Neutral	73.0	12.0	50	50	['calm', 'relaxed']	['Neutral_4.mp4']
+WATCH	Negative	2.0	26.0	73	0	['disgusted', 'worried', 'upset']	['Negative_SD_1.mp4']
+DISTANCE	Neutral	50.0	50.0	23	50	['dull']	['Neutral_6.mp4']
+DISTANCE	Negative	32.0	6.0	29	100	['unpleasant']	['Negative_SD_3.mp4']
+IMMERSE	Neutral	78.0	50.0	50	0	['elated', 'content']	['Neutral_3.mp4']
+IMMERSE	Negative	49.0	50.0	12	2	['dull']	['Negative_SD_2.mp4']
+WATCH	Neutral	76.0	48.0	66	50	['soothing', 'relaxed', 'chill', 'nostalgic']	['Neutral_2.mp4']
+WATCH	Negative	40.0	80.0	28	51	['frightened']	['Negative_FA_1.mp4']
+DISTANCE	Neutral	50.0	50.0	3	94	['dull']	['Neutral_5.mp4']
+DISTANCE	Negative	14.0	64.0	12	100	['worried']	['Negative_FA_3.mp4']
+IMMERSE	Neutral	50.0	18.0	50	0	['bored']	['Neutral_1.mp4']
+IMMERSE	Negative	0.0	97.0	99	0	['scared', 'disgusted']	['Negative_FA_2.mp4']
+Question	ExpressionComfort	70
+Question	ExpressionConfidence	71
+Question	BreathingControl	28
+
+```
 
 ***
 [Return to Video Task](https://github.com/TheEmBodyStudy/Wiki_draft/wiki/Video-Task)
