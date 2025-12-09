@@ -23,7 +23,7 @@ At the conclusion of the task participants responded to four statements/question
 
 ## Trial Structure
 
-<img width="1285" height="21.7" alt="image" src="https://github.com/user-attachments/assets/e25a61f1-b2ba-4132-93fc-6e8eaf070f28" />
+<img width="1000" height="589" alt="image" src="https://github.com/user-attachments/assets/e25a61f1-b2ba-4132-93fc-6e8eaf070f28" />
 
 
 ***
