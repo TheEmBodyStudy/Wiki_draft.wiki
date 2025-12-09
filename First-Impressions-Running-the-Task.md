@@ -43,7 +43,59 @@ At the end of the practice, you will be randomly assigned your role, rated or ra
 
 So, you are going to be the person being rated. As a reminder: the other person will be viewing the live stream of you on their screen and making ratings. Please sit still and look directly at the cross on the screen. When you see a question on the screen, please answer quickly using the sliding scale. We will also keep a recording of the livestreamed video. The task will begin as soon as the countdown finishes. 
 
+# Output
 
+he task generates a structured TSV file (sub-###_hdt_breath_hold.tsv) containing:
+
+Participant ID
+Date (YYYY-MM-DD)
+Time (HH:MM:SS)
+QuestionIndex (Question number during RATING)
+QuestionText	
+Rating	
+Condition (Task Condition)
+X (Affect Grid Coordinate)
+Y (Affect Grid Coordinate)
+Intensity
+Free Text
+
+It will be saved in the beh directory:
+
+Raw_data/
+  └── sub-###/
+      └── ses-##/
+          ├── beh/
+          │   └── sub-###_social_evaluation.tsv
+          ├── physio/
+          └── logs/
+
+The file should look like this:
+
+```
+Participant ID	124
+QuestionIndex	QuestionText	Rating	Condition	X	Y	Intensity	FreeText
+1	looks tense	68	RATE_Training	NA	NA	NA	"[""Not at all"", ""Definitely""]"
+2	seems uncomfortable being recorded	50	RATE_Training	NA	NA	NA	"[""Not at all"", ""Definitely""]"
+3	is blushing	22	RATE_Training	NA	NA	NA	"[""Not at all"", ""Definitely""]"
+
+Affect_Grid	Affect_Grid_RATE	NA	RATE_Training	49.0	15.0	36	NA
+
+Bored_0	Affect_Rating_RATED	8	RATED_Training	NA	NA	NA	['Very bored', 'Very engaged']
+Anxiety_0	Affect_Rating_RATED	99	RATED_Training	NA	NA	NA	['Very anxious', 'Very relaxed']
+Affect_Grid	Affect_Grid_RATED	NA	RATED_Training	50.0	49.0	7	NA
+
+Bored_1	Affect_Rating_RATED	28	RATED_Task	NA	NA	NA	['Very bored', 'Very engaged']
+Anxiety_1	Affect_Rating_RATED	97	RATED_Task	NA	NA	NA	['Very anxious', 'Very relaxed']
+Bored_2	Affect_Rating_RATED	0	RATED_Task	NA	NA	NA	['Very bored', 'Very engaged']
+Anxiety_2	Affect_Rating_RATED	99	RATED_Task	NA	NA	NA	['Very anxious', 'Very relaxed']
+Bored_3	Affect_Rating_RATED	0	RATED_Task	NA	NA	NA	['Very bored', 'Very engaged']
+Anxiety_3	Affect_Rating_RATED	100	RATED_Task	NA	NA	NA	['Very anxious', 'Very relaxed']
+
+Affect_Grid	Affect_Grid_RATED	NA	RATED_Task	19.0	2.0	20	NA
+
+Words	Words_RATED	NA	RATED_Task	NA	NA	NA	bored
+Words	Words_RATED	NA	RATED_Task	NA	NA	NA	nothing much.
+```
 
 ***
 [Return to First Impressions](https://github.com/TheEmBodyStudy/Wiki_draft/wiki/First-Impressions)
