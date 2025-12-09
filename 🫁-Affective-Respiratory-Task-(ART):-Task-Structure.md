@@ -12,6 +12,15 @@ At the end of each trial participants respond to the following questions on a sc
 6. How relieved were you?
 7. How flat or numb did you feel?
 
+
+At the conclusion of the task participants responded to four statements/questions:
+
+1. I found the task — [Not unpleasant, Very unpleasant]
+2. I felt dizzy or lightheaded — [Not at all, Completely]
+3. I felt breathless or had trouble breathing — [Not at all, Completely]
+4. If you have asthma, how severe were your symptoms in the last week? — [No asthma / None, Very severe]
+
+
 ## Trial Structure
 
 
