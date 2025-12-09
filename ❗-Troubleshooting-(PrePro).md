@@ -22,6 +22,4 @@
 ## SOFTWARE ARCHITECTURE:
 The following software architecture maps might help you to locate the source of your problem:
 
-
-### Preprocess Data:
-<img width="917" height="1751" alt="image" src="https://github.com/user-attachments/assets/9dc96b8a-b64c-4f77-bd5b-ce4e57531493" />
+<img width="917" height="1751" alt="image" src="https://github.com/user-attachments/assets/92dd3f19-dc53-4b96-a918-7558f2a27111" />
