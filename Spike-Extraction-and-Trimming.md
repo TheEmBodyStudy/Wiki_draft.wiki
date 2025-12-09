@@ -4,7 +4,7 @@ The first step of the preprocessing toolkit (if any form of physiological data i
 
 ### `spike_extraction_df()` 
 
-1. **Extracts data**: It uses `spike_extraction` to retrieve channel data from the spike file.
+1. **Extracts data**: It uses `spike_extraction()` to retrieve channel data from the spike file.
     1. **Channel data**: Numerical data from all channels, which are rounded to 5 decimal places.
     2. **Text markers**: Time-based markers and their associated strings from text-mark channels.
     
