@@ -4,3 +4,6 @@ In this adaptation of a two-interval forced choice Heartbeat Discrimination Task
 
 ## Trial Structure
 <img width="978" height="475" alt="hdt_bh" src="https://github.com/user-attachments/assets/65cc436c-5131-44f8-8823-5613b021f50d" />
+
+***
+[Return to Heartbeat Discrimination Task with and without Breath Hold](https://github.com/TheEmBodyStudy/Wiki_draft/wiki/%E2%9D%A4%EF%B8%8F--Heartbeat-Discrimination-Task-with-and-without-Breath-Hold)
