@@ -59,9 +59,9 @@ Raw_data/
 The file should look like this: 
 
 ```
-Participant ID	124
-Date	2025-11-17
-Time	15:06:27
+Participant ID	###
+Date	YYY-MM-DD
+Time	HH:MM:SS
 Condition	Trial	Delay	Button	Response_code	Confidence
 Training	1	500	out-of-sync	0	85
 Training	2	250	in-sync	1	100
