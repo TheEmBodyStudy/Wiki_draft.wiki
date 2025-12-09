@@ -73,7 +73,7 @@ The Active Stand Test is a diagnostic procedure designed to assess orthostatic i
 ### 
 <img width="600" height="50" alt="image" src="https://github.com/user-attachments/assets/ef1aeb5a-5a45-4073-9b74-2153ea0dd447" />
 
-EMOSPAM description
+The Emotion Spatial Arrangement Method (Emo-SpAM) requires participants to position 31 emotion words around the computer screen, placing them at distances from one another that are proportional to subjective similarity.
 
 [Read More →](link)
 
