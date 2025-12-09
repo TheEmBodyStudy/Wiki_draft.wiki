@@ -73,3 +73,21 @@ python -m ipykernel install --user --name=myenv --display-name "Python 3.9 (myen
 # Instructions to link python and MATLAB: MATLAB engine.
 
 In order to run the respiration tasks that are coded in MATLAB, you will need to install the matlab engine. Instructions to do this can be found [here](https://uk.mathworks.com/help/matlab/matlab_external/install-the-matlab-engine-for-python.html).
+
+Step 1: Open PowerShell as Admin
+    * Search “PowerShell” in Start Menu → Right-click → “Run as administrator”
+    * Navigate to MATLAB engine folder:
+    * cd "C:\Program Files\MATLAB\R2023b\extern\engines\python"
+
+Step 2: Use your venv Python explicitly
+    * C:\Users\Researcher\Desktop\Hannah_test\Em_Body_toolkit\.venv\Scripts\python.exe setup.py install
+    * Running this as admin allows Python to build and copy the engine package successfully.
+
+Step 3: Verify installation
+
+    * After the install finishes:
+    * C:\Users\Researcher\Desktop\Hannah_test\Em_Body_toolkit\.venv\Scripts\python.exe
+    * Then in Python:
+        * import matlab.engine
+        * eng = matlab.engine.start_matlab("-desktop")
+        * print("MATLAB Engine is working!")    
