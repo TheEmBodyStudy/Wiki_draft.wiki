@@ -7,6 +7,4 @@ A forced choice task measuring cardiac interoception where participants discrimi
 
 ▶️[Running the task](https://github.com/Hannah-Savage/Wiki_draft/wiki/%E2%9D%A4%EF%B8%8F-Heartbeat-Discrimination-Task-with-and-without-Breath-Hold:-Running-the-task)
 
-ℹ️ [Additional Information](Link)
-
 We have a page with ❗️[troubleshooting](https://github.com/Hannah-Savage/Wiki_draft/wiki/%E2%9D%97-Troubleshooting#%EF%B8%8F-heartbeat-discrimination-task-with-and-without-breath-hold) solutions for issues we encountered.
