@@ -5,7 +5,7 @@ Run `Em_Body_toolkit.py` and click away!
 ```
 python Em_Body_toolkit.py
 ```
-<img width="898" height="420" alt="image" src="https://github.com/user-attachments/assets/608c7acb-5174-4d63-af02-118117aa75e7" />
+<img width="1196" height="626" alt="image" src="https://github.com/user-attachments/assets/5181e27f-9477-4e21-88c1-5ca952eb0f76" />
 
 ***
 ## Run a task
