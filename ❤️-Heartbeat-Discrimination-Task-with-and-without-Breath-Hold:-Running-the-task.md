@@ -56,5 +56,33 @@ Raw_data/
           └── logs/
 ```
 
+The file should look like this: 
+
+```
+Participant ID	124
+Date	2025-11-17
+Time	15:06:27
+Condition	Trial	Delay	Button	Response_code	Confidence
+Training	1	500	out-of-sync	0	85
+Training	2	250	in-sync	1	100
+no breathhold	1	500	in-sync	1	65
+no breathhold	2	250	in-sync	1	90
+no breathhold	3	250	in-sync	1	90
+no breathhold	4	250	in-sync	1	50
+no breathhold	5	500	out-of-sync	0	40
+breathhold	6	250	in-sync	1	80
+breathhold	7	250	in-sync	1	100
+breathhold	8	500	out-of-sync	0	90
+breathhold	9	500	out-of-sync	0	90
+breathhold	10	500	out-of-sync	0	100
+no breathhold	11	250	in-sync	1	100
+no breathhold	12	250	out-of-sync	0	45
+no breathhold	13	500	in-sync	1	70
+...
+Post_task_question	TaskGeneral	24	NA	NA	NA
+Post_task_question	Difficulty	55	NA	NA	NA
+Post_task_question	Breathless	60	NA	NA	NA
+```
+
 ***
 [Return to Heartbeat Discrimination Task with and without Breath Hold](https://github.com/TheEmBodyStudy/Wiki_draft/wiki/%E2%9D%A4%EF%B8%8F--Heartbeat-Discrimination-Task-with-and-without-Breath-Hold)
