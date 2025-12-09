@@ -4,15 +4,15 @@ To set Python to version 3.9 for this instance, you need to ensure that Python 3
 
 Here's how you can do it:
 
-1. Install Python 3.9:
+### 1. Install Python 3.9:
 
 > Download and install Python 3.9 from [the official Python website](https://www.python.org/downloads/release/python-3913/).
 
-2. Add the Python.exe path to the System Path
+### 2. Add the Python.exe path to the System Path
 
 > Find Python's install path, copy it, add to PATH in Windows environment variables. [More info here.](https://realpython.com/add-python-to-path/#how-to-add-python-to-path-on-windows)
 
-3. Create a virtual environment using Python 3.9:
+### 3. Create a virtual environment using Python 3.9:
 
 > IN TERMINAL:
 > Open a terminal or command prompt.
@@ -25,7 +25,7 @@ py -3.9 -m venv .venv
 > Open a terminal or command prompt.
 Open the Command Palette (Ctrl+Shift+P), start typing the Python: Create Environment command to search, and then select the command. The command presents a list of environment types, Venv or Conda. For this example, select Venv. Create Environment dropdown. The command then presents a list of interpreters that can be used for your project. Select the interpreter you installed at the beginning of the tutorial. Virtual environment interpreter selection
 
-4. Activate the virtual environment:
+### 4. Activate the virtual environment:
 
 >> On Windows:
 
@@ -39,7 +39,7 @@ Open the Command Palette (Ctrl+Shift+P), start typing the Python: Create Environ
 source .venv/bin/activate
 ```
 
-5. Install the required packages:
+### 5. Install the required packages:
 > Within your virtual environment run: 
 ```
 cd [PATH TO EMBODY TOOLKIT]/
@@ -74,19 +74,24 @@ python -m ipykernel install --user --name=myenv --display-name "Python 3.9 (myen
 
 In order to run the respiration tasks that are coded in MATLAB, you will need to install the matlab engine. Instructions to do this can be found [here](https://uk.mathworks.com/help/matlab/matlab_external/install-the-matlab-engine-for-python.html).
 
-Step 1: Open PowerShell as Admin
-    * Search “PowerShell” in Start Menu → Right-click → “Run as administrator”
-    * Navigate to MATLAB engine folder:
-    * cd "C:\Program Files\MATLAB\R2023b\extern\engines\python"
+### Step 1: Open PowerShell as Admin
+* Search “PowerShell” in Start Menu → Right-click → “Run as administrator”
+* Navigate to MATLAB engine folder:
 
-Step 2: Use your venv Python explicitly
-    * C:\Users\Researcher\Desktop\Hannah_test\Em_Body_toolkit\.venv\Scripts\python.exe setup.py install
-    * Running this as admin allows Python to build and copy the engine package successfully.
+`cd "C:\Program Files\MATLAB\R2023b\extern\engines\python"`
 
-Step 3: Verify installation
-    * After the install finishes:
-    * C:\Users\Researcher\Desktop\Hannah_test\Em_Body_toolkit\.venv\Scripts\python.exe
-    * Then in Python:
-        * import matlab.engine
-        * eng = matlab.engine.start_matlab("-desktop")
-        * print("MATLAB Engine is working!")    
+### Step 2: Use your .venv Python explicitly
+
+`C:\Users\Researcher\Desktop\Hannah_test\Em_Body_toolkit\.venv\Scripts\python.exe setup.py install`
+
+* Running this as admin allows Python to build and copy the engine package successfully.
+
+### Step 3: Verify installation
+* After the install finishes:
+`C:\Users\Researcher\Desktop\Hannah_test\Em_Body_toolkit\.venv\Scripts\python.exe`
+* Then in Python:
+```
+import matlab.engine
+eng = matlab.engine.start_matlab("-desktop")
+print("MATLAB Engine is working!")    
+```
