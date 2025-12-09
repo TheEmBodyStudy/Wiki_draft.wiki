@@ -83,4 +83,4 @@ This means the computer cannot communicate with the respiration device.
 The following software architecture maps might help you to locate the source of your problem:
 
 ### Run tasks:
-<img width="948" height="1332" alt="image" src="https://github.com/user-attachments/assets/c6004ef0-d8c4-49a9-8325-a572b6b53e9d" />
+<img width="955" height="1592" alt="image" src="https://github.com/user-attachments/assets/e21b17c2-660e-4c33-8026-ff4b8c062e6b" />
