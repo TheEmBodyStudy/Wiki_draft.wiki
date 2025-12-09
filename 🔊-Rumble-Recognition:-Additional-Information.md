@@ -33,3 +33,6 @@ Full information available [here](https://uk.huel.com/pages/the-huel-black-editi
 ![image](https://github.com/user-attachments/assets/ee527592-dfc9-4098-b661-047157bd9466)
 ![image](https://github.com/user-attachments/assets/a55a5fa6-b8ea-4989-b20e-f3df37587ab4)
 
+
+***
+[Return to Rumble Recognition](https://github.com/TheEmBodyStudy/Wiki_draft/wiki/%F0%9F%94%8A-Rumble-Recognition)
