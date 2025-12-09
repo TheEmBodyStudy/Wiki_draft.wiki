@@ -18,3 +18,7 @@ Task code is within:
 `hdt_breath_hold_task.py`
 `hdt_breath_hold_functions.py`
 
+
+***
+[Return to Heartbeat Discrimination Task with and without Breath Hold](https://github.com/TheEmBodyStudy/Wiki_draft/wiki/%E2%9D%A4%EF%B8%8F--Heartbeat-Discrimination-Task-with-and-without-Breath-Hold)
+
