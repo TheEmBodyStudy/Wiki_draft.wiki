@@ -100,4 +100,4 @@ VALSALVA MANEUVER DESCRIPTION
 
 ***
 ### How it works:
-<img width="955" height="1592" alt="image" src="https://github.com/user-attachments/assets/ff4d9e08-3c10-4909-bc27-b872924d3a08" />
+<img width="955" height="1592" alt="image" src="https://github.com/user-attachments/assets/bacad8ef-53f1-4dd2-b79d-4ff1ce51eb98" />
