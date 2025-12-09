@@ -7,7 +7,7 @@ A systematic assessment of emotion-breathing interactions, measuring affective s
 
 [Read More →](https://github.com/Hannah-Savage/Wiki_draft/wiki/%F0%9F%AB%81-Affective-Respiratory-Task-(ART))
 
-### <img width="600" height="50" alt="image" src="https://github.com/user-attachments/assets/dc5fdd93-a98d-408c-8fd5-0dd23ee40b97" />
+### <img width="347" height="428" alt="image" src="https://github.com/user-attachments/assets/5506e38c-adf0-4c71-934d-b06f29df7899" />
 
 GUIDED RESPIRATION DESCRIPTION
 
