@@ -20,6 +20,6 @@
 
 ***
 ## SOFTWARE ARCHITECTURE:
-The following software architecture maps might help you to locate the source of your problem:
+The following software architecture map might help you to locate the source of your problem:
 
 <img width="917" height="1751" alt="image" src="https://github.com/user-attachments/assets/92dd3f19-dc53-4b96-a918-7558f2a27111" />
