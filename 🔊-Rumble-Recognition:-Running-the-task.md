@@ -79,5 +79,58 @@ Raw_data/
           └── logs/
 ```
 
+The file should look like this: 
+
+```
+Participant ID	###
+Trial	Participant_Sound_Loc	Button	Response_code	Confidence
+Training	1	Sound 2	2	66
+Question	Hunger1	30	NA	NA
+Question	Thirst1 	60	NA	NA
+Question	Nausea1	0	NA	NA
+Question	Disgust1 	0	NA	NA
+0	1	Sound 2	2	91
+1	1	Sound 1	1	66
+2	2	Sound 2	2	100
+3	1	Sound 1	1	60
+...
+Question	Hunger2	39	NA	NA
+Question	Thirst2 	56	NA	NA
+Question	Nausea2	0	NA	NA
+Question	Disgust2 	0	NA	NA
+8	2	Sound 2	2	28
+9	2	Sound 1	1	49
+10	2	Sound 2	2	48
+11	1	Sound 2	2	65
+12	1	Sound 2	2	13
+...
+Question	Hunger3	59	NA	NA
+Question	Thirst3 	58	NA	NA
+Question	Nausea3	1	NA	NA
+Question	Disgust3 	0	NA	NA
+16	1	Sound 1	1	60
+17	1	Sound 2	2	86
+18	1	Sound 1	1	70
+...
+Question	Hunger4	57	NA	NA
+Question	Thirst4 	14	NA	NA
+Question	Nausea4	2	NA	NA
+Question	Disgust4 	2	NA	NA
+24	1	Sound 1	1	98
+25	1	Sound 2	2	54
+26	2	Sound 2	2	68
+...
+Question	Hunger5	60	NA	NA
+Question	Thirst5 	7	NA	NA
+Question	Nausea5	0	NA	NA
+Question	Disgust5 	0	NA	NA
+Question	TaskGeneral	50	NA	NA
+Question	Difficulty	67	NA	NA
+Question	Gut_Norm 	82	NA	NA
+Question	Drink_Like 	51	NA	NA
+
+```
+
+
 ***
 [Return to Rumble Recognition](https://github.com/TheEmBodyStudy/Wiki_draft/wiki/%F0%9F%94%8A-Rumble-Recognition)
