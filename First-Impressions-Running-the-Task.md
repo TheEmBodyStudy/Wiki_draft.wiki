@@ -60,7 +60,7 @@ Intensity
 Free Text
 
 It will be saved in the beh directory:
-
+```
 Raw_data/
   └── sub-###/
       └── ses-##/
@@ -68,11 +68,12 @@ Raw_data/
           │   └── sub-###_social_evaluation.tsv
           ├── physio/
           └── logs/
+```
 
 The file should look like this:
 
 ```
-Participant ID	124
+Participant ID	###
 QuestionIndex	QuestionText	Rating	Condition	X	Y	Intensity	FreeText
 1	looks tense	68	RATE_Training	NA	NA	NA	"[""Not at all"", ""Definitely""]"
 2	seems uncomfortable being recorded	50	RATE_Training	NA	NA	NA	"[""Not at all"", ""Definitely""]"
@@ -94,7 +95,7 @@ Anxiety_3	Affect_Rating_RATED	100	RATED_Task	NA	NA	NA	['Very anxious', 'Very rel
 Affect_Grid	Affect_Grid_RATED	NA	RATED_Task	19.0	2.0	20	NA
 
 Words	Words_RATED	NA	RATED_Task	NA	NA	NA	bored
-Words	Words_RATED	NA	RATED_Task	NA	NA	NA	nothing much.
+Words	Words_RATED	NA	RATED_Task	NA	NA	NA	nothing much
 ```
 
 ***
