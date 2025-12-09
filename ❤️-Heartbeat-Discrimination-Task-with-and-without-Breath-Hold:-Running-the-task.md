@@ -51,7 +51,7 @@ Raw_data/
   └── sub-###/
       └── ses-##/
           ├── beh/
-          │   └── sub-###__hdt_breath_hold.tsv
+          │   └── sub-###_hdt_breath_hold.tsv
           ├── physio/
           └── logs/
 ```
