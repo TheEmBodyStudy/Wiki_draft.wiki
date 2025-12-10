@@ -1,5 +1,3 @@
-# 🚀 Getting Started
-
 ## Option 1: Standalone Executable (Easiest)
 
 **For Windows users who want a simple all-in-one installation:**
