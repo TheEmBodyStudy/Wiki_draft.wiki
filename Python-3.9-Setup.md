@@ -79,6 +79,7 @@ In order to run the respiration tasks that are coded in MATLAB, you will need to
 `C:\Users\Researcher\Desktop\Hannah_test\Em_Body_toolkit\.venv\Scripts\python.exe setup.py install`
 
 * Running this as admin allows Python to build and copy the engine package successfully.
+* Make sure that the folder names do not contain any spaces as it will cause the code to not work!
 
 ### Step 3: Verify installation
 * After the install finishes:
