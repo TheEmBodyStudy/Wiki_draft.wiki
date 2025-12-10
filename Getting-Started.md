@@ -3,7 +3,10 @@
 Run `Em_Body_toolkit.py` and click away!
 
 ```
-python Em_Body_toolkit.py
+(with your virtual environment activated) 
+.venv\Scripts\activate
+python .\Em_Body_toolkit.py
+
 ```
 <img width="532" height="275" alt="image" src="https://github.com/user-attachments/assets/5181e27f-9477-4e21-88c1-5ca952eb0f76" />
 
