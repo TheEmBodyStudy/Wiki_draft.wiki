@@ -33,12 +33,6 @@ Open the Command Palette (Ctrl+Shift+P), start typing the Python: Create Environ
 .venv\Scripts\activate
 ```
 
->> On macOS and Linux:
-
-```
-source .venv/bin/activate
-```
-
 ### 5. Install the required packages:
 > Within your virtual environment run: 
 ```
