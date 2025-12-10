@@ -1,27 +1,21 @@
-## Option 1: Standalone Executable (Easiest)
+## Downloading the toolbox
 
-**For Windows users who want a simple all-in-one installation:**
+Download the repository as a ZIP file and unzip it!
 
-1. Download the latest `Em_Body_Toolkit.exe` from [Releases]()
-2. Run the executable - it will automatically:
-   - Create a Python virtual environment
-   - Install all required packages
-   - Set up necessary configurations
-3. Follow the on-screen prompts to collect task data, pre-process data and copy it!
-4. The toolkit will launch automatically after installation
+## Installing Python and MATLAB
 
-**No Python installation required!** The .exe includes everything you need.
+For instructions on how to install Python (version 3.9.13), you can view [this page](https://github.com/TheEmBodyStudy/Wiki_draft/wiki/Python-3.9-Setup)! 
 
-## Option 2: Python Installation (For Developers)
+## Launching the toolbox
 
-1. Set up your Python 3.9 environment and make sure you have all required packages installed:
-  [See more info here](https://github.com/TheEmBodyStudy/Wiki_draft/wiki/Python-3.9-Setup)
+Run `Em_Body_toolkit.py` and click away!
 
-2. Launch the toolkit:
-   ```python
-   python Em_Body_toolkit.py
-   ```
+```
+(with your virtual environment activated) 
+.venv\Scripts\activate
+python .\Em_Body_toolkit.py
 
+```
 <img width="532" height="275" alt="image" src="https://github.com/user-attachments/assets/5181e27f-9477-4e21-88c1-5ca952eb0f76" />
 
 ***
