@@ -6,6 +6,19 @@ Download the repository as a ZIP file and unzip it!
 
 For instructions on how to install Python (version 3.9.13), you can view [this page](https://github.com/TheEmBodyStudy/Wiki_draft/wiki/Python-3.9-Setup)! 
 
+MATLAB can be downloaded [here](https://www.mathworks.com/products/get-matlab.html?s_tid=gn_getml%E3%80%82) through your institution
+
+### Additional installations
+
+To run the Em-Body toolkit, you will need to have Microsoft Visual C++ 14.0 or greater installed on your computer. Get it with "Microsoft C++ Build Tools": https://visualstudio.microsoft.com/visual-cpp-build-tools/
+
+GStreamer is also required: https://gstreamer.freedesktop.org/download/
+
+
+## Installing the toolbox
+
+...
+
 ## Launching the toolbox
 
 Run `Em_Body_toolkit.py` and click away!
