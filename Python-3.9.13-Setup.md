@@ -1,6 +1,6 @@
-# Instructions to create a new virtual environment and set your kernel to Python 3.9.
+# Instructions to create a new virtual environment and set your kernel to Python 3.9.13.
 
-To set Python to version 3.9.13 for this instance, you need to ensure that Python 3.9 is installed on your system and then create a virtual environment using Python 3.9.13. 
+To set Python to version 3.9.13 for this instance, you need to ensure that Python 3.9.13 is installed on your system and then create a virtual environment using Python 3.9.13. 
 
 Here's how you can do it:
 
