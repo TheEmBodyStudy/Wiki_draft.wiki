@@ -13,7 +13,7 @@ We have a page with ❗️[troubleshooting](https://github.com/TheEmBodyStudy/Wi
 ***
 If you use this task please consider citing the following publication*:
 
-Lim, W.P.H., Savage, H.S., Longley, B.F., Critchley, H.D., Dalgleish, T., & Nord, C.L., & Garfinkel, S.N. (2025). The impact of emotion regulation strategies on experiential and physiological responses to negative emotional videos.
+Lim, W. P. H., Savage, H. S., Longley, B. F., Critchley, H. D., Dalgleish, T., & Nord, C. L., & Garfinkel, S. N. (2025). The impact of emotion regulation strategies on experiential and physiological responses to negative emotional videos.
 
 *_*Please note that this is a submitted manuscript that has not (yet!) completed peer review._*
 
