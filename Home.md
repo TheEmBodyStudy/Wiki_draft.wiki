@@ -18,6 +18,11 @@ The Em-Body Study Toolkit is a comprehensive Python package that streamlines the
 - **Detailed Logging**
 - **Quality Control Reports**
 
+## Getting Started
+
+- [Setting up Python and the toolbox](https://github.com/TheEmBodyStudy/Wiki_draft/wiki/Python-3.9-Setup)
+- [Using the toolbox](https://github.com/TheEmBodyStudy/Wiki_draft/wiki/Getting-Started)
+
 ## Support
 - [Data Copy GUI](https://github.com/TheEmBodyStudy/Wiki_draft/wiki/Data-Copy-GUI)
 - [Issue Tracker](https://github.com/Hannah-Savage/Em_Body_toolkit/issues)
