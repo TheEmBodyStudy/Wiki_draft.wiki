@@ -1,3 +1,9 @@
+-------
+
+###  For general troubleshooting questions see [this page](https://github.com/TheEmBodyStudy/Wiki_draft/wiki/Getting-Started#general-troubleshooting)!
+
+-------
+
 ## 🔊 [Rumble Recognition](https://github.com/Hannah-Savage/Wiki_draft/wiki/%F0%9F%94%8A-Rumble-Recognition)
 ❗ **Static noise**
 
