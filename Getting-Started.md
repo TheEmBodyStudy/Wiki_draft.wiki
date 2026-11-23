@@ -42,8 +42,14 @@ python .\Em_Body_toolkit.py
 Select whether you are processing a one or more participants (and if so in sequence or parallel), and the directory the data files are in.
 Then press 'Save and Run Preprocessing'
 
-
 <img width="532" height="275" alt="image" src="https://github.com/user-attachments/assets/2d1e9578-a974-4933-a31b-cb99eeb3e2cf" />
 
+## General Troubleshooting
 
+**For specific troubleshooting questions see [this page](https://github.com/TheEmBodyStudy/Wiki_draft/wiki/%E2%9D%97-Troubleshooting) for running specific tasks and [this page](https://github.com/TheEmBodyStudy/Wiki_draft/wiki/%E2%9D%97-Troubleshooting-(PrePro)) for preprocessing**
 
+❗ **I can't run Em_Body_toolkit.py!**
+
+_Solution_: If you find this error message (```Program 'python.exe' failed to run: Access is denied```), this could be due to your antivirus system blocking Python from initialising. To fix this, ensure the folder containing the toolkit is included in your antivirus exclusions list.
+
+[Microsoft Defender Antivirus/Windows Security](https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-security-center-antivirus#add-exclusions-for-microsoft-defender-antivirus-in-the-windows-security-app)
