@@ -1,3 +1,9 @@
+-------
+
+###  For general troubleshooting questions see [this page](https://github.com/TheEmBodyStudy/Wiki_draft/wiki/Getting-Started#general-troubleshooting)!
+
+-------
+
 ## [Spike Extraction and Trimming](https://github.com/TheEmBodyStudy/Wiki_draft/wiki/Spike-Extraction-and-Trimming)
 ❗ **Extraction is empty**
 
